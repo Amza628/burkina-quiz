@@ -1,0 +1,642 @@
+[
+  {
+    "id": "rpp_p_001",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel est l'objectif principal de la RPP en matière de sécurité nationale ?",
+    "options": [
+      "Déléguer la sécurité aux forces étrangères",
+      "Reconquérir le territoire national contre les groupes armés terroristes",
+      "Négocier un cessez-le-feu permanent avec les jihadistes",
+      "Abandonner les zones rurales pour sécuriser les villes"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP a fait de la reconquête territoriale sa priorité absolue, avec une stratégie combinant armée nationale, VDP et nouveaux partenaires militaires.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_002",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Le 30 septembre est une date symbolique pour la RPP. Que s'est-il passé ce jour ?",
+    "options": [
+      "La proclamation de l'indépendance du Burkina Faso",
+      "Le coup d'État du Capitaine Ibrahim Traoré en 2022",
+      "La première élection présidentielle après la transition",
+      "La signature de l'accord de l'AES"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le 30 septembre 2022, le Capitaine Ibrahim Traoré renversa le Lieutenant-Colonel Paul-Henri Damiba et prit le contrôle du pays, donnant naissance à la RPP.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_003",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel mouvement politique burkinabè soutient la RPP ?",
+    "options": [
+      "Le Congrès pour la Démocratie et le Progrès (CDP)",
+      "Le Mouvement Patriotique pour la Sauvegarde et la Restauration (MPSR)",
+      "Le Peuple Uni pour le Développement (PUD)",
+      "Le Front Populaire de Libération (FPL)"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le MPSR (Mouvement Patriotique pour la Sauvegarde et la Restauration), dans sa deuxième version (MPSR-2), est l'organe politique qui porte la RPP d'Ibrahim Traoré.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_004",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe économique la RPP défend-elle pour les ressources naturelles du Burkina ?",
+    "options": [
+      "Libéralisation totale et ouverture aux investisseurs étrangers",
+      "La souveraineté économique et le contrôle national des richesses",
+      "La nationalisation sous contrôle international",
+      "Le partenariat exclusif avec la Chine"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP défend que les richesses du Burkina (or, manganèse, coton) doivent d'abord profiter au peuple burkinabè, dans la droite ligne du principe sankariste de souveraineté économique.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_005",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quelle a été la réaction de la CEDEAO face à la prise de pouvoir d'Ibrahim Traoré ?",
+    "options": [
+      "Reconnaissance immédiate du nouveau gouvernement",
+      "Sanctions économiques et diplomatiques contre le Burkina",
+      "Médiation militaire pour rétablir l'ordre constitutionnel",
+      "Indifférence totale"
+    ],
+    "bonneReponse": 1,
+    "explication": "La CEDEAO imposa des sanctions au Burkina Faso après le coup d'État du 30 septembre 2022, exigeant un retour rapide à l'ordre constitutionnel, ce qui contribua à la détérioration des relations.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_006",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel est le principal défi sécuritaire que la RPP doit affronter ?",
+    "options": [
+      "Les conflits inter-ethniques dans le nord",
+      "Les attaques des groupes armés liés à Al-Qaïda (JNIM) et à l'État Islamique (EIGS)",
+      "Les tensions avec la Côte d'Ivoire",
+      "Les rébellions des anciens militaires de Compaoré"
+    ],
+    "bonneReponse": 1,
+    "explication": "Depuis 2015, le Burkina fait face à des attaques de groupes armés terroristes affiliés au JNIM (Groupe de Soutien à l'Islam et aux Musulmans) et à l'EIGS (État Islamique au Grand Sahara).",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_007",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quelle est la vision de la RPP pour l'éducation et la formation des jeunes ?",
+    "options": [
+      "Maintenir le système éducatif hérité de la colonisation",
+      "Former une jeunesse consciente, patriote et compétente au service du développement national",
+      "Privatiser entièrement l'éducation",
+      "Supprimer l'enseignement du français au profit des langues locales"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP, dans la continuité de la RDP, veut former une jeunesse engagée et consciente de son histoire, capable de participer activement au développement et à la défense du Burkina Faso.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_008",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Comment la RPP gère-t-elle la question de la transition vers un gouvernement civil ?",
+    "options": [
+      "Elle a fixé un calendrier précis et irréversible de retour à la démocratie",
+      "Elle subordonne le retour à l'ordre constitutionnel à la stabilisation sécuritaire du pays",
+      "Elle refuse définitivement tout retour à la démocratie",
+      "Elle organise des élections anticipées sous contrôle militaire"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP conditionne le retour à l'ordre constitutionnel à la résolution de la crise sécuritaire, argument critiqué par l'opposition mais défendu comme une nécessité pragmatique.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_009",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel discours d'Ibrahim Traoré est considéré comme son intervention internationale la plus marquante à ce jour ?",
+    "options": [
+      "Son discours à l'Union Africaine en 2023",
+      "Son discours au sommet Russie-Afrique de Saint-Pétersbourg en 2023",
+      "Son discours à l'ONU en septembre 2023 où il dénonça le néocolonialisme",
+      "Son discours de prise de pouvoir du 30 septembre 2022"
+    ],
+    "bonneReponse": 2,
+    "explication": "En septembre 2023, Ibrahim Traoré prononça un discours remarqué à l'Assemblée générale de l'ONU où il dénonça le pillage des ressources africaines et la complicité des institutions internationales avec le néocolonialisme.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_010",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quelle est la position officielle de la RPP sur le franc CFA ?",
+    "options": [
+      "Défense inconditionnelle du CFA comme garantie de stabilité",
+      "Sortie immédiate et unilatérale du CFA",
+      "Remise en question de la dépendance au CFA et réflexion sur une souveraineté monétaire",
+      "Création d'une monnaie commune uniquement avec le Mali et le Niger"
+    ],
+    "bonneReponse": 2,
+    "explication": "La RPP questionne le franc CFA comme instrument de domination française, sans avoir encore officialisé une sortie. C'est un sujet de débat actif dans le cadre de l'AES.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_011",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quelle est la particularité de la stratégie militaire de la RPP par rapport aux gouvernements précédents ?",
+    "options": [
+      "Recours exclusif à l'armée régulière sans civils",
+      "Stratégie combinée armée-VDP-nouveaux partenaires, sans dépendance à un seul allié",
+      "Sous-traitance totale de la sécurité à des mercenaires",
+      "Retrait total des zones rurales pour défendre uniquement les grandes villes"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP adopte une stratégie hybride : armée nationale renforcée, VDP mobilisés, et nouveaux partenaires militaires (dont la Russie), rompant avec la dépendance exclusive à la France.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_012",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel parallèle peut-on tracer entre la politique d'Ibrahim Traoré et celle de Sankara en matière de relations avec la France ?",
+    "options": [
+      "Les deux ont maintenu des relations cordiales avec Paris",
+      "Les deux ont cherché à renforcer la coopération franco-burkinabè",
+      "Les deux ont rompu avec la logique de dépendance française, Sankara diplomatiquement et Traoré par l'expulsion militaire",
+      "Aucun parallèle : leurs approches sont totalement différentes"
+    ],
+    "bonneReponse": 2,
+    "explication": "Sankara dénonça publiquement la Françafrique et l'aide conditionnelle française. Traoré alla plus loin en expulsant les militaires français. Les deux incarnent une rupture avec la dépendance post-coloniale envers Paris.",
+    "citation": "« L'histoire jugera qui avait raison. » — Ibrahim Traoré"
+  },
+  {
+    "id": "rpp_p_013",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guide la RPP dans le recrutement des VDP ?",
+    "options": [
+      "La conscription obligatoire de tous les hommes valides",
+      "Le volontariat encadré : mobiliser ceux qui veulent se battre et les former pour éviter les dérives",
+      "Le recrutement exclusif parmi les anciens militaires",
+      "La sélection par les chefs de village sans contrôle central"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe du volontariat encadré pour les VDP : la motivation volontaire garantit l'engagement, et la formation et l'encadrement évitent que des civils armés deviennent incontrôlables.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_014",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guide la RPP dans sa communication avec les populations des zones de conflit ?",
+    "options": [
+      "Le silence total pour ne pas informer l'ennemi",
+      "L'information régulière pour maintenir la confiance et éviter les rumeurs déstabilisatrices",
+      "La désinformation pour protéger les opérations militaires",
+      "La délégation de la communication aux chefs locaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe que les populations affectées ont le droit d'être informées : le silence officiel crée des rumeurs et de la méfiance qui fragilisent le soutien populaire à l'effort de guerre.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_015",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe la RPP applique-t-elle dans la reconquête des territoires libérés ?",
+    "options": [
+      "Sécuriser militairement puis attendre que les populations reviennent d'elles-mêmes",
+      "Sécuriser et immédiatement rétablir les services publics pour montrer que l'État est de retour",
+      "Sécuriser et installer des administrations militaires permanentes",
+      "Sécuriser et déléguer la reconstruction aux ONG internationales"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de reconquête intégrale : reprendre un territoire militairement n'est que la première étape, il faut immédiatement y rétablir l'État avec ses services pour gagner durablement les cœurs.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_016",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guide la politique économique d'urgence de la RPP ?",
+    "options": [
+      "L'austérité budgétaire pour rassurer les marchés financiers",
+      "La priorité aux dépenses de sécurité et aux besoins essentiels des populations sur les indicateurs macroéconomiques",
+      "Le libre marché comme seul mécanisme d'allocation efficace des ressources",
+      "L'endettement massif pour financer simultanément la guerre et le développement"
+    ],
+    "bonneReponse": 1,
+    "explication": "En période de crise existentielle, la RPP applique le principe du triage économique : la sécurité du peuple et ses besoins essentiels passent avant l'équilibre des comptes ou les indicateurs économiques formels.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_017",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guide la RPP dans ses relations avec les chefs traditionnels des zones rurales ?",
+    "options": [
+      "Les remplacer par des représentants nommés par le gouvernement central",
+      "Les associer comme partenaires dans la sécurité et la gestion locale tout en maintenant l'autorité de l'État",
+      "Les ignorer comme vestiges d'un ordre féodal incompatible avec la révolution",
+      "Les subordonner entièrement à l'administration militaire régionale"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de partenariat pragmatique avec les chefs traditionnels : leur légitimité locale est un atout pour la sécurité communautaire, à condition qu'ils restent dans le cadre de l'autorité de l'État.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_018",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe la RPP applique-t-elle dans la gestion des prisonniers et suspects terroristes ?",
+    "options": [
+      "La liberté totale d'action des forces de sécurité sans contrôle",
+      "Le droit applicable même en temps de guerre : les suspects ont des droits même s'ils sont combattants",
+      "L'exécution sommaire pour décourager les recrutements jihadistes",
+      "La délégation aux juridictions internationales pour éviter les critiques"
+    ],
+    "bonneReponse": 1,
+    "explication": "Même en temps de crise sécuritaire, la RPP affirme appliquer le principe que le droit s'applique à tous : la fin ne justifie pas tous les moyens, et traiter les suspects dignement préserve la légitimité de l'État.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_019",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guide la RPP dans la diversification de ses partenaires militaires ?",
+    "options": [
+      "Remplacer simplement la France par la Russie comme puissance tutélaire unique",
+      "Ne dépendre d'aucun partenaire unique : diversifier pour préserver la liberté de choix",
+      "Rejeter tous les partenaires étrangers pour une défense exclusivement nationale",
+      "Rejoindre l'alliance militaire la plus puissante pour la protection maximale"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de diversification souveraine : avoir plusieurs partenaires militaires différents empêche la dépendance envers l'un d'eux et préserve la liberté de décision stratégique.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_020",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe la RPP applique-t-elle dans la mobilisation patriotique de la jeunesse ?",
+    "options": [
+      "L'endoctrinement idéologique obligatoire dans les écoles",
+      "L'éveil de la conscience historique : connaître son histoire pour comprendre les enjeux présents",
+      "La formation militaire obligatoire dès l'adolescence",
+      "La propagande médiatique unilatérale sans débat critique"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe d'éveil historique : une jeunesse qui connaît l'histoire de Sankara, de la colonisation et des luttes africaines comprend pourquoi la souveraineté est un enjeu vital aujourd'hui.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_021",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guide la RPP dans ses négociations avec les organisations humanitaires internationales ?",
+    "options": [
+      "Les accepter sans conditions pour maximiser l'aide aux populations",
+      "Coopérer avec celles qui respectent la souveraineté burkinabè et les priorités nationales",
+      "Les refuser toutes comme instruments d'ingérence étrangère",
+      "Les accepter uniquement si elles viennent de pays amis du Burkina"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de coopération conditionnelle : les organisations humanitaires sont bienvenues si elles respectent la souveraineté burkinabè et s'inscrivent dans les priorités nationales.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_022",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guide la RPP dans sa politique de formation de l'armée nationale ?",
+    "options": [
+      "Former les officiers exclusivement dans les académies militaires étrangères",
+      "Former en priorité sur le sol burkinabè avec des partenaires choisis selon les besoins réels",
+      "Copier intégralement les doctrines militaires françaises en les adaptant",
+      "Recruter des mercenaires expérimentés pour former rapidement l'armée"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de formation souveraine : former ses soldats sur son propre sol, avec des partenaires choisis librement selon les besoins réels, pour créer une armée enracinée dans la réalité burkinabè.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_023",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe la RPP applique-t-elle dans la gestion de l'information sur la situation sécuritaire ?",
+    "options": [
+      "La transparence totale pour informer l'opinion nationale et internationale",
+      "L'équilibre entre le droit à l'information du peuple et la nécessité de ne pas aider l'ennemi",
+      "La censure complète pour éviter la panique et le découragement",
+      "La délégation de l'information aux médias internationaux jugés neutres"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe d'équilibre informationnel : le peuple a le droit de connaître la situation générale, mais les détails tactiques qui pourraient aider l'ennemi doivent être protégés.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_024",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guide la vision à long terme de la RPP pour la stabilité du Burkina ?",
+    "options": [
+      "La victoire militaire complète comme condition préalable à tout développement",
+      "La double victoire simultanée : sécuritaire sur le terrain et développement pour tarir les sources du jihadisme",
+      "La stabilisation par la négociation avec tous les groupes armés sans exception",
+      "La stabilisation par l'intégration dans un dispositif sécuritaire international"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de victoire intégrale : gagner militairement sans développer économiquement ne résout rien, car la pauvreté et l'injustice continueront à alimenter le recrutement jihadiste.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_025",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guide la RPP dans la distribution de l'aide alimentaire aux populations déplacées ?",
+    "options": [
+      "La distribution selon les affinités politiques des bénéficiaires",
+      "La priorité aux plus vulnérables : femmes, enfants et personnes âgées en premier",
+      "La délégation totale aux ONG sans contrôle de l'État",
+      "La distribution uniforme à tous les déplacés sans distinction"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe humanitaire de priorité aux plus vulnérables : dans une crise de déplacement, les femmes seules, les enfants et les personnes âgées ont des besoins plus urgents et doivent être servis en priorité.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_026",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guide la RPP dans ses relations avec les pays voisins non membres de l'AES ?",
+    "options": [
+      "L'hostilité envers tous les pays ayant maintenu des relations avec la France",
+      "La coopération de bon voisinage : la sécurité régionale nécessite de coopérer même avec des partenaires différents",
+      "L'indifférence totale envers les pays non alignés sur la même position souverainiste",
+      "La pression diplomatique pour qu'ils rejoignent l'AES"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de bon voisinage pragmatique : même avec des pays qui n'ont pas les mêmes positions politiques, la coopération sécuritaire et économique est nécessaire car les problèmes régionaux ne s'arrêtent pas aux frontières.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_027",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guide la RPP dans la lutte contre la corruption au sein de l'armée ?",
+    "options": [
+      "La tolérance des petites corruptions pour maintenir la cohésion des troupes",
+      "La tolérance zéro : un soldat qui vole son peuple trahit doublement sa mission de le défendre",
+      "La gestion discrète des cas de corruption pour éviter de démoraliser l'armée",
+      "La délégation de la lutte anti-corruption aux juridictions civiles ordinaires"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de tolérance zéro militaire : un soldat corrompu non seulement vole le peuple, mais affaiblit la cohésion et la crédibilité de l'armée dans sa mission de défense nationale.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_028",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guide la RPP dans le développement de son industrie de défense nationale ?",
+    "options": [
+      "Acheter tout le matériel militaire à l'étranger pour obtenir la meilleure qualité",
+      "Développer progressivement des capacités de production et de maintenance locales pour réduire la dépendance",
+      "Copier les technologies militaires étrangères sans payer de brevets",
+      "Nationaliser les entreprises étrangères présentes dans le secteur de la défense"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de développement progressif d'une industrie de défense nationale : ne pas pouvoir entretenir et réparer ses propres armes crée une dépendance stratégique dangereuse pour la souveraineté.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_029",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guide la RPP dans sa politique de réconciliation avec les anciens combattants jihadistes repentis ?",
+    "options": [
+      "Le refus total de toute discussion avec quiconque a porté les armes contre l'État",
+      "La réintégration conditionnelle : ceux qui se rendent et acceptent les conditions de l'État peuvent être réinsérés",
+      "L'amnistie générale pour maximiser le nombre de renditions",
+      "La délégation des négociations aux médiateurs internationaux neutres"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de réintégration conditionnelle : certains jihadistes ont été recrutés par nécessité ou manipulation et peuvent être réinsérés, à condition qu'ils renoncent à la violence et se soumettent à l'autorité de l'État.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_030",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guide la RPP dans sa politique de communication internationale ?",
+    "options": [
+      "Le silence diplomatique pour éviter les critiques des partenaires occidentaux",
+      "La défense proactive de la souveraineté : expliquer et justifier les choix burkinabè sur la scène internationale",
+      "La délégation de la communication internationale aux ambassadeurs de l'AES",
+      "La recherche du soutien des médias internationaux favorables à la révolution"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de communication souveraine active : expliquer ses choix au monde, défendre ses positions dans les forums internationaux, sans complexe ni justification excessive envers les puissances critiques.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_031",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guide la RPP dans la planification de l'après-crise sécuritaire ?",
+    "options": [
+      "Attendre la fin de la guerre pour commencer à planifier le développement",
+      "Planifier simultanément la sécurité et le développement : reconstruire pendant qu'on sécurise",
+      "Déléguer la planification post-conflit aux organisations internationales spécialisées",
+      "Se concentrer exclusivement sur la victoire militaire avant tout autre objectif"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de planification simultanée : attendre la paix totale pour commencer à développer est une erreur car le développement lui-même contribue à la paix en réduisant la pauvreté qui alimente le jihadisme.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_032",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guide la RPP dans la formation civique des VDP ?",
+    "options": [
+      "Leur apprendre uniquement les techniques militaires nécessaires au combat",
+      "Les former aussi aux droits humains et à leur rôle de protecteurs des civils, pas de bourreaux",
+      "Les laisser gérer leurs relations avec les civils selon leurs propres règles",
+      "Les former selon les doctrines militaires de leurs instructeurs russes"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP forme les VDP aux droits humains, appliquant le principe que des combattants qui ne respectent pas les civils qu'ils sont censés protéger deviennent eux-mêmes un problème sécuritaire.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_033",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guide la RPP dans sa politique de gestion des médias nationaux ?",
+    "options": [
+      "La liberté totale de la presse sans aucune restriction",
+      "L'information au service de la sécurité nationale et de la mobilisation patriotique",
+      "La censure totale de toute information critique envers le gouvernement",
+      "La délégation de la régulation des médias à un organisme indépendant"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe que l'information doit contribuer à la sécurité nationale et à la mobilisation patriotique, sans pour autant devenir une simple propagande qui perd toute crédibilité auprès du peuple.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_034",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guide la politique de la RPP sur le retour des déplacés dans leurs villages d'origine ?",
+    "options": [
+      "Le retour forcé dès que la zone est sécurisée militairement",
+      "Le retour volontaire et sécurisé : les déplacés reviennent quand ils se sentent en sécurité et quand les services de base sont rétablis",
+      "L'installation permanente des déplacés dans les grandes villes pour éviter de nouveaux déplacements",
+      "La délégation de la gestion des retours aux organisations humanitaires internationales"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe du retour volontaire et digne : forcer des gens à retourner dans leurs villages avant que la sécurité et les services soient rétablis crée de nouvelles victimes et détruit la confiance envers l'État.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_035",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guide la vision de la RPP sur l'avenir institutionnel du Burkina après la transition ?",
+    "options": [
+      "Le maintien d'un régime militaire permanent comme seule garantie de stabilité",
+      "La construction d'institutions démocratiques solides qui survivent aux individus qui les créent",
+      "Le retour aux institutions politiques qui existaient avant 2022",
+      "La création d'un système politique entièrement nouveau inspiré des révolutions africaines"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP affirme vouloir construire des institutions durables, appliquant le principe sankariste que la vraie révolution ne dépend pas d'un homme mais crée des structures solides qui continuent de servir le peuple après lui.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_036",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guide la RPP dans sa gestion des tensions entre impératifs militaires et droits civils ?",
+    "options": [
+      "La primauté absolue des impératifs militaires sur tous les droits civils en temps de guerre",
+      "L'équilibre nécessaire : la sécurité justifie des restrictions temporaires mais pas la suppression définitive des droits",
+      "La primauté absolue des droits civils même quand la sécurité nationale est menacée",
+      "La délégation de cet équilibre aux juridictions internationales des droits humains"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe d'équilibre difficile : certaines restrictions des libertés peuvent être nécessaires en temps de guerre, mais elles doivent être temporaires, proportionnées et justifiées par la réelle nécessité sécuritaire.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_037",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guide la politique de la RPP sur l'enseignement des langues nationales à l'école ?",
+    "options": [
+      "Enseigner exclusivement en français pour préparer les élèves aux examens internationaux",
+      "Introduire progressivement les langues nationales dans l'enseignement primaire pour faciliter l'apprentissage",
+      "Enseigner exclusivement en langues nationales en abandonnant le français",
+      "Laisser chaque école choisir librement sa langue d'enseignement"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe pédagogique que les enfants apprennent mieux dans leur langue maternelle, surtout aux premières étapes de l'éducation. L'introduction des langues nationales améliore les résultats scolaires.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_038",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guide la RPP dans sa politique de partenariat avec les entreprises minières ?",
+    "options": [
+      "Accueillir tous les investisseurs miniers sans condition pour maximiser les revenus",
+      "Renégocier les contrats pour augmenter la part de l'État et imposer des obligations de transformation locale",
+      "Nationaliser immédiatement toutes les mines sans compensation",
+      "Exclure les entreprises des pays qui ont critiqué le Burkina"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de souveraineté minière négociée : renégocier les contrats pour que le peuple reçoive une part juste des richesses de son sous-sol, tout en maintenant un environnement attractif pour les investissements.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_039",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guide la vision globale de la RPP sur la sécurité collective en Afrique de l'Ouest ?",
+    "options": [
+      "Chaque pays doit assurer sa sécurité seul sans dépendre de ses voisins",
+      "La sécurité collective africaine par les Africains : les pays du Sahel peuvent et doivent se défendre ensemble sans tutelle extérieure",
+      "La délégation de la sécurité régionale aux organisations internationales comme l'ONU",
+      "L'alliance avec une grande puissance tutélaire pour garantir la sécurité régionale"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe de sécurité collective africaine autonome : les pays sahéliens peuvent construire eux-mêmes leur architecture de sécurité commune, sans avoir besoin d'une puissance étrangère pour les protéger ou les instruire.",
+    "citation": null
+  },
+  {
+    "id": "rpp_p_040",
+    "module": "rpp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe ultime guide la RPP dans sa conception de la révolution burkinabè ?",
+    "options": [
+      "La révolution appartient au chef qui l'a initiée et s'arrêtera avec lui",
+      "La révolution appartient au peuple et doit se poursuivre au-delà des individus qui la portent",
+      "La révolution est un moment exceptionnel qui doit rapidement laisser place à la normalité",
+      "La révolution est un instrument temporaire pour rétablir l'ordre constitutionnel"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP applique le principe fondamental hérité de Sankara : la révolution appartient au peuple burkinabè tout entier et non à un homme ou un groupe. Elle doit se poursuivre au-delà de Traoré, portée par un peuple conscient et souverain.",
+    "citation": "« La révolution n'est pas un événement, c'est un processus permanent. »"
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "rdp_ideaux_001",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Que signifie RDP ?",
+    "options": [
+      "Révolution Démocratique et Populaire",
+      "République Démocratique du Peuple",
+      "Rassemblement pour le Développement Populaire",
+      "Révolution du Développement Progressiste"
+    ],
+    "bonneReponse": 0,
+    "explication": "La RDP (Révolution Démocratique et Populaire) est le nom donné à la révolution burkinabè proclamée le 4 août 1983 par Thomas Sankara.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_002",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "En quelle année Thomas Sankara a-t-il proclamé la RDP ?",
+    "options": [
+      "1980",
+      "1982",
+      "1983",
+      "1985"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le 4 août 1983, Thomas Sankara prit le pouvoir et proclama la Révolution Démocratique et Populaire au Burkina Faso.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_003",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal central Sankara plaçait-il au cœur de la RDP ?",
+    "options": [
+      "L'intégration dans le marché mondial",
+      "La souveraineté nationale et la dignité du peuple africain",
+      "L'alignement sur l'Union Soviétique",
+      "Le développement par l'aide étrangère"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara plaçait la souveraineté nationale et la dignité du peuple burkinabè et africain au cœur de la RDP, refusant toute tutelle étrangère.",
+    "citation": "« Notre patrie ou la mort, nous vaincrons ! » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_ideaux_004",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal Sankara incarnait-il en changeant le nom de Haute-Volta en Burkina Faso ?",
+    "options": [
+      "Le rejet de toutes les langues africaines",
+      "La rupture avec l'identité coloniale et l'affirmation d'une dignité africaine",
+      "L'alignement sur les pays anglophones",
+      "La création d'une nouvelle ethnie nationale"
+    ],
+    "bonneReponse": 1,
+    "explication": "En renommant la Haute-Volta en Burkina Faso (Pays des Hommes Intègres) le 4 août 1984, Sankara symbolisait la rupture avec le nom colonial et l'affirmation d'une identité africaine fière.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_005",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal guidait la politique d'autosuffisance alimentaire de Sankara ?",
+    "options": [
+      "Vendre les surplus céréaliers à l'étranger",
+      "Nourrir le peuple burkinabè par ses propres ressources sans dépendre de l'aide étrangère",
+      "Importer des aliments de qualité pour les villes",
+      "Créer une industrie agroalimentaire pour l'export"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait que le Burkina nourrisse son propre peuple sans dépendre de l'aide alimentaire étrangère, incarnant l'idéal de souveraineté alimentaire.",
+    "citation": "« Produisons et consommons burkinabè. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_ideaux_006",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal panafricaniste Sankara défendait-il dans ses discours internationaux ?",
+    "options": [
+      "La compétition entre nations africaines pour attirer les investisseurs",
+      "L'unité africaine et la résistance collective contre l'impérialisme",
+      "L'intégration de l'Afrique dans le système économique occidental",
+      "La neutralité de l'Afrique dans les conflits mondiaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara prônait l'unité africaine et la résistance collective contre l'impérialisme, estimant que les pays africains devaient s'unir pour faire face ensemble aux dominations extérieures.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_007",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Sankara exprimait-il en portant des vêtements tissés localement ?",
+    "options": [
+      "L'économie sur le budget vestimentaire de l'État",
+      "La fierté de la production locale et le rejet du mimétisme culturel occidental",
+      "La promotion du tourisme artisanal burkinabè",
+      "Le respect des traditions religieuses locales"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara portait le faso dan fani (tissu local) pour incarner l'idéal de consommation locale et de fierté culturelle africaine, refusant d'imiter les dirigeants africains en costume occidental.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_008",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal guidait la création des Comités de Défense de la Révolution (CDR) ?",
+    "options": [
+      "Surveiller les opposants politiques",
+      "Impliquer directement le peuple dans la gestion des affaires publiques à la base",
+      "Former une armée parallèle au service de Sankara",
+      "Remplacer les chefs traditionnels par des militants"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les CDR incarnaient l'idéal de démocratie participative directe : chaque citoyen devait être acteur de la révolution, pas simple spectateur des décisions prises en haut.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_009",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Sankara défendait-il sur la question de la dette africaine ?",
+    "options": [
+      "Rembourser la dette pour gagner la confiance des créanciers",
+      "Refuser collectivement une dette illégitime imposée par les anciens colonisateurs",
+      "Renégocier la dette bilatéralement avec chaque créancier",
+      "Contracter de nouvelles dettes pour développer l'Afrique"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara défendait l'idéal de refus collectif d'une dette qu'il considérait illégitime, contractée par des régimes corrompus au profit des colonisateurs, pas du peuple.",
+    "citation": "« La dette est une reconquête savamment organisée. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_ideaux_010",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal écologique Sankara portait-il dès les années 1980 ?",
+    "options": [
+      "L'industrialisation rapide sans contrainte environnementale",
+      "La lutte contre la désertification et la responsabilité des générations présentes envers la nature",
+      "Le développement du tourisme de nature pour attirer des devises",
+      "La protection de quelques parcs naturels pour l'image internationale"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara fut l'un des premiers dirigeants africains à parler de crise écologique, lançant des programmes massifs de reboisement et défendant l'idéal d'une révolution respectueuse de la nature.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_011",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal guidait la politique de Sankara envers la jeunesse burkinabè ?",
+    "options": [
+      "Former des techniciens pour les entreprises étrangères",
+      "Éveiller une jeunesse consciente, patriote et actrice de son propre développement",
+      "Préparer les jeunes à émigrer vers les pays développés",
+      "Endoctriner la jeunesse à l'idéologie marxiste-léniniste"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait former une jeunesse éveillée, fière de son identité et engagée pour le développement de son pays, pas des jeunes cherchant à fuir ou à imiter l'Occident.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_012",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Sankara exprimait-il dans son discours à l'ONU en 1984 ?",
+    "options": [
+      "Demander une augmentation de l'aide internationale à l'Afrique",
+      "Défendre la dignité africaine et dénoncer le néocolonialisme devant la communauté mondiale",
+      "Proposer un plan de développement financé par l'Occident",
+      "Annoncer le retrait du Burkina des organisations internationales"
+    ],
+    "bonneReponse": 1,
+    "explication": "À l'ONU en 1984, Sankara porta l'idéal de dignité africaine devant le monde entier, dénonçant la dette, le néocolonialisme, l'apartheid et défendant les peuples opprimés.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_013",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Sankara exprimait-il en refusant l'aide alimentaire internationale ?",
+    "options": [
+      "La méfiance envers les organisations humanitaires",
+      "La dignité : un peuple doit nourrir lui-même ses enfants et non tendre la main éternellement",
+      "L'idéologie communiste hostile aux organisations occidentales",
+      "La volonté de punir les pays qui imposaient des conditions à leur aide"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara refusait l'aide alimentaire non par idéologie mais par dignité : accepter éternellement la charité des autres peuples humilie une nation et crée une dépendance qui perpétue la domination.",
+    "citation": "« Celui qui vous nourrit vous dominera. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_ideaux_014",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Sankara défendait-il en soutenant les mouvements de libération en Namibie et en Palestine ?",
+    "options": [
+      "L'expansion de l'influence burkinabè à l'international",
+      "La solidarité universelle avec tous les peuples opprimés, au-delà des frontières",
+      "L'alignement sur le bloc soviétique qui soutenait ces mêmes mouvements",
+      "La stratégie diplomatique pour obtenir des sièges dans les organisations internationales"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara portait l'idéal de solidarité universelle : la révolution burkinabè ne pouvait pas être indifférente à l'oppression d'autres peuples, qu'ils soient africains, palestiniens ou latino-américains.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_015",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal sous-tendait la politique de Sankara de construire des infrastructures sans aide étrangère ?",
+    "options": [
+      "L'économie sur les intérêts des emprunts",
+      "La preuve que les Africains peuvent se développer par leurs propres forces et intelligence",
+      "L'hostilité envers les entreprises de construction étrangères",
+      "La volonté de garder le contrôle technique sur toutes les infrastructures"
+    ],
+    "bonneReponse": 1,
+    "explication": "Construire la voie ferrée Ouagadougou-Kaya sans aide étrangère incarnait l'idéal que les Africains peuvent réaliser eux-mêmes leur développement, brisant le mythe de l'incapacité africaine.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_016",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Sankara portait-il sur le rôle de l'armée dans la société burkinabè ?",
+    "options": [
+      "L'armée comme force de répression au service du pouvoir",
+      "L'armée au service du peuple, participant au développement et à la protection des plus vulnérables",
+      "L'armée comme élite séparée et privilégiée de la société",
+      "L'armée comme instrument de politique étrangère offensive"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait une armée populaire : les soldats devaient participer aux récoltes, construire des écoles, soigner les malades. L'armée n'était pas une caste séparée mais une force au service du peuple.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_017",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal guidait la vision de Sankara sur les relations entre le Burkina et la France ?",
+    "options": [
+      "Le maintien de relations privilégiées héritées de la colonisation",
+      "Des relations d'égal à égal sans tutelle ni ingérence, basées sur le respect mutuel",
+      "La rupture totale et définitive avec la France",
+      "L'intégration progressive dans la sphère économique française"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara ne voulait pas rompre avec la France mais transformer la relation : passer d'une relation coloniale de domination à une relation entre nations souveraines et égales, sans Françafrique.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_018",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal ultime Sankara résumait-il dans sa phrase 'La patrie ou la mort, nous vaincrons' ?",
+    "options": [
+      "La glorification de la mort au combat",
+      "L'engagement total et sans condition du révolutionnaire pour son peuple, jusqu'au sacrifice suprême",
+      "La menace envers les opposants politiques intérieurs",
+      "L'appel à la guerre contre les pays voisins"
+    ],
+    "bonneReponse": 1,
+    "explication": "Cette devise exprimait l'idéal révolutionnaire absolu : le vrai patriote place la liberté de son peuple au-dessus de sa propre vie. Sankara le prouva en restant au Burkina malgré les menaces.",
+    "citation": "« La patrie ou la mort, nous vaincrons ! » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_ideaux_019",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal Sankara incarnait-il en refusant la climatisation dans son bureau ?",
+    "options": [
+      "L'économie d'énergie nationale",
+      "L'exemplarité : le dirigeant vit comme le peuple qu'il gouverne",
+      "La méfiance envers la technologie occidentale",
+      "La résistance aux conditions climatiques difficiles"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara refusait la climatisation car la majorité des Burkinabè n'en avait pas. L'idéal : un dirigeant révolutionnaire ne peut pas s'offrir des conforts que son peuple ne peut pas se payer.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_020",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal guidait la mobilisation des femmes dans l'armée burkinabè sous la RDP ?",
+    "options": [
+      "Le manque de soldats masculins disponibles",
+      "L'égalité réelle entre hommes et femmes dans toutes les sphères de la société",
+      "La stratégie militaire de surprise face aux ennemis",
+      "La conformité aux pratiques des pays socialistes alliés"
+    ],
+    "bonneReponse": 1,
+    "explication": "Intégrer les femmes dans l'armée exprimait l'idéal d'égalité réelle : si la révolution émancipe le peuple, elle doit commencer par abolir les inégalités entre hommes et femmes dans tous les domaines.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_021",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal Sankara exprimait-il en construisant des écoles dans chaque village ?",
+    "options": [
+      "La formation de fonctionnaires pour l'administration centrale",
+      "Le droit de chaque enfant burkinabè à l'éducation quelle que soit son origine",
+      "L'augmentation du nombre de diplômés pour attirer les investisseurs",
+      "La stratégie de contrôle idéologique des populations rurales"
+    ],
+    "bonneReponse": 1,
+    "explication": "Construire des écoles dans chaque village incarnait l'idéal que l'éducation est un droit universel : l'enfant d'un paysan du Sahel mérite autant d'apprendre que l'enfant d'un fonctionnaire de Ouagadougou.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_022",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Sankara défendait-il concernant les ressources minières du Burkina ?",
+    "options": [
+      "Les vendre au plus offrant pour maximiser les revenus",
+      "Les exploiter au profit du peuple burkinabè et non des multinationales étrangères",
+      "Les conserver intactes pour les générations futures",
+      "Les échanger contre une aide militaire avec les pays alliés"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait que les richesses du sous-sol burkinabè profitent d'abord au peuple burkinabè, incarnant l'idéal de souveraineté économique sur les ressources naturelles nationales.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_023",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal guidait la politique de Sankara contre la corruption des fonctionnaires ?",
+    "options": [
+      "La répression pénale sévère pour dissuader",
+      "L'intégrité comme valeur fondamentale : servir l'État c'est servir le peuple, pas s'enrichir",
+      "La surveillance électronique des comptes bancaires",
+      "La rotation rapide des postes pour empêcher les habitudes corruptrices"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara combattait la corruption en portant l'idéal que tout fonctionnaire est un serviteur du peuple : trahir sa mission par l'enrichissement personnel est une trahison de la révolution elle-même.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_024",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Sankara exprimait-il en organisant des procès publics contre les anciens dirigeants corrompus ?",
+    "options": [
+      "La vengeance politique contre ses adversaires",
+      "La justice populaire : rendre des comptes au peuple est une obligation de tout dirigeant",
+      "La propagande révolutionnaire pour discréditer l'opposition",
+      "La conformité aux standards juridiques internationaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les Tribunaux Populaires de la Révolution incarnaient l'idéal que les dirigeants doivent rendre des comptes au peuple, brisant l'impunité traditionnelle des élites politiques africaines.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_025",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal la politique culturelle de Sankara exprimait-elle en valorisant le FESPACO ?",
+    "options": [
+      "Attirer les touristes et les devises étrangères",
+      "Le cinéma africain comme outil d'émancipation et de narration de l'Afrique par elle-même",
+      "Copier le modèle hollywoodien pour concurrencer l'Occident",
+      "Créer une industrie cinématographique exportatrice"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara soutenait le FESPACO car il incarnait l'idéal que l'Afrique doit raconter sa propre histoire avec ses propres mots et images, sans attendre que l'Occident la représente.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_026",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Sankara incarnait-il en se déplaçant à vélo dans Ouagadougou ?",
+    "options": [
+      "La promotion du sport et de la santé physique",
+      "La proximité avec le peuple et le refus des symboles ostentatoires du pouvoir",
+      "La stratégie écologique de réduction des émissions de CO2",
+      "L'économie sur le carburant du parc automobile présidentiel"
+    ],
+    "bonneReponse": 1,
+    "explication": "Se déplacer à vélo exprimait l'idéal de proximité avec le peuple : le président révolutionnaire n'est pas un être supérieur isolé dans une limousine, il partage la vie ordinaire de ses concitoyens.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_027",
+    "module": "rdp",
+    "categorie": "moyen",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Sankara défendait-il sur le non-alignement du Burkina dans la Guerre Froide ?",
+    "options": [
+      "L'alignement discret sur l'URSS tout en apparaissant neutre",
+      "L'indépendance réelle vis-à-vis des deux blocs : ni vassalité envers l'Est ni envers l'Ouest",
+      "La neutralité passive sans position sur les conflits mondiaux",
+      "L'intégration dans le bloc occidental pour bénéficier de son aide"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara défendait un non-alignement actif : le Burkina coopérait avec Cuba, l'URSS, la Chine mais aussi avec des pays occidentaux, choisissant librement ses partenaires selon ses intérêts.",
+    "citation": "« Notre révolution n'est ni de l'Est ni de l'Ouest, elle est africaine. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_ideaux_028",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Sankara exprimait-il en insistant sur la scolarisation des filles ?",
+    "options": [
+      "La réduction du taux de natalité par l'éducation féminine",
+      "L'égalité des chances : une société ne peut se développer en laissant la moitié de ses enfants sans éducation",
+      "La conformité aux exigences de l'UNICEF pour obtenir des financements",
+      "La formation d'une main-d'œuvre féminine pour les industries textiles"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara insistait sur la scolarisation des filles car il portait l'idéal qu'une société qui prive ses filles d'éducation se condamne elle-même : elle gaspille la moitié de son intelligence et de son potentiel.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_029",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Sankara exprimait-il en réduisant son propre salaire présidentiel ?",
+    "options": [
+      "La démonstration que le Burkina n'avait pas les moyens de payer un salaire élevé",
+      "L'exemplarité absolue : le dirigeant ne peut demander des sacrifices au peuple qu'il ne s'impose pas à lui-même",
+      "La stratégie pour paraître humble aux yeux des bailleurs étrangers",
+      "La conformité aux recommandations du FMI sur l'austérité budgétaire"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara réduisit son salaire à environ 450 dollars par mois, incarnant l'idéal d'exemplarité : un révolutionnaire ne peut demander à son peuple de se serrer la ceinture tout en vivant dans l'opulence.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_030",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal guidait la vision de Sankara sur les États-Unis d'Afrique ?",
+    "options": [
+      "La création d'un super-État africain centralisé sous leadership burkinabè",
+      "Une fédération volontaire d'États africains souverains unis pour faire face aux défis communs",
+      "L'imitation du modèle américain appliqué au continent africain",
+      "Une union économique sur le modèle de l'Union Européenne"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara rêvait d'États-Unis d'Afrique : non pas la dissolution des nations, mais une fédération volontaire permettant aux peuples africains d'agir collectivement face à l'impérialisme et au sous-développement.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_031",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Sankara portait-il sur la relation entre révolution et tradition africaine ?",
+    "options": [
+      "Abolir toutes les traditions comme freins au progrès",
+      "Distinguer les traditions libératrices à conserver des pratiques oppressives à transformer",
+      "Conserver toutes les traditions comme patrimoine immuable",
+      "Remplacer les traditions africaines par une culture révolutionnaire importée"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara ne rejetait pas la tradition africaine en bloc : il voulait conserver ce qui émancipe (solidarité, sagesse collective) et transformer ce qui opprime (excision, mariage forcé, féodalisme rural).",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_032",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal la politique de santé communautaire de la RDP incarnait-elle ?",
+    "options": [
+      "Former le maximum de médecins spécialistes pour les hôpitaux de la capitale",
+      "La santé comme droit universel accessible à tous, y compris dans les villages les plus reculés",
+      "Attirer des médecins étrangers en offrant de meilleures conditions salariales",
+      "Privatiser la santé pour améliorer sa qualité par la concurrence"
+    ],
+    "bonneReponse": 1,
+    "explication": "En construisant des cases de santé dans chaque village, la RDP incarnait l'idéal que la santé est un droit universel : l'enfant d'un village reculé mérite des soins autant que le citadin.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_033",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal exprimait la politique de Sankara d'envoyer des médecins et enseignants dans les zones rurales reculées ?",
+    "options": [
+      "Punir les fonctionnaires en les exilant loin de la capitale",
+      "L'État révolutionnaire doit servir en priorité ceux qui en ont le plus besoin",
+      "Réduire la surpopulation des fonctionnaires à Ouagadougou",
+      "Tester les compétences des nouveaux diplômés avant de les affecter en ville"
+    ],
+    "bonneReponse": 1,
+    "explication": "Envoyer médecins et enseignants dans les zones rurales exprimait l'idéal que l'État révolutionnaire doit aller vers ceux qui en ont le plus besoin, pas concentrer ses services là où vivent les élites.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_034",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Sankara exprimait-il en jouant lui-même de la guitare lors d'événements publics ?",
+    "options": [
+      "La promotion personnelle à travers la musique",
+      "L'art et la culture comme expression authentique de l'âme révolutionnaire du peuple",
+      "La stratégie de communication pour séduire la jeunesse",
+      "Le désir de devenir musicien professionnel après la politique"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara musicien exprimait l'idéal que la révolution n'est pas uniquement politique et économique : elle est aussi culturelle et artistique. L'art est une arme de la conscience révolutionnaire.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_035",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal guidait le refus de Sankara d'accepter des financements étrangers assortis de conditions politiques ?",
+    "options": [
+      "La méfiance idéologique envers tous les pays étrangers",
+      "La souveraineté réelle : celui qui finance dicte, donc accepter des conditions c'est vendre sa liberté",
+      "L'orgueil national sans considération pragmatique",
+      "La stratégie pour obtenir de meilleures conditions de financement"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara refusait les financements conditionnels car il portait l'idéal que la souveraineté réelle s'arrête là où commence la dépendance financière : un pays qui ne peut refuser l'argent d'autrui n'est pas libre.",
+    "citation": "« Celui qui vous nourrit vous dominera. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_ideaux_036",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Sankara défendait-il sur la révolution et les générations futures ?",
+    "options": [
+      "La révolution doit produire des résultats immédiats ou elle échoue",
+      "Planter des arbres et bâtir des institutions durables même si les fruits seront cueillis par d'autres",
+      "La révolution appartient à la génération qui la fait uniquement",
+      "Les générations futures devront faire leur propre révolution selon leur contexte"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara plantait des millions d'arbres dont il ne verrait jamais l'ombre, incarnant l'idéal que le révolutionnaire travaille pour les générations futures autant que pour les siennes.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_037",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal Sankara exprimait-il en rendant obligatoire le port du faso dan fani pour les fonctionnaires ?",
+    "options": [
+      "Soutenir l'industrie textile burkinabè pour des raisons économiques",
+      "La fierté culturelle et l'affirmation de l'identité africaine dans la sphère officielle",
+      "Réduire les dépenses vestimentaires des fonctionnaires",
+      "Se différencier symboliquement des régimes précédents"
+    ],
+    "bonneReponse": 1,
+    "explication": "Imposer le tissu local dans les bureaux officiels exprimait l'idéal que l'identité africaine doit être célébrée et non cachée, même — surtout — dans les espaces du pouvoir.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_038",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal Sankara exprimait-il en participant lui-même aux journées de travaux collectifs ?",
+    "options": [
+      "La démonstration de sa bonne condition physique",
+      "Le leader révolutionnaire ne donne pas des ordres du bureau : il travaille avec son peuple",
+      "La stratégie médiatique pour être photographié avec les travailleurs",
+      "L'obligation protocolaire des présidents de la RDP"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara participait aux travaux collectifs — reboisement, construction — incarnant l'idéal que le leader révolutionnaire n'est pas au-dessus du peuple mais en son sein, partageant ses efforts.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_039",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal Sankara incarnait-il en apprenant à jouer de la guitare et en se produisant publiquement ?",
+    "options": [
+      "La promotion de la musique burkinabè à l'international",
+      "L'art comme dimension essentielle de la révolution et de la vie humaine épanouie",
+      "La stratégie de séduction de la jeunesse par la culture",
+      "Le désir de devenir artiste après sa carrière politique"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara musicien incarnait l'idéal que la révolution n'est pas que politique : elle libère aussi l'homme dans sa totalité, y compris dans sa dimension artistique et créative.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_040",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal guidait la politique de Sankara de construire des stades et terrains de sport dans tout le pays ?",
+    "options": [
+      "La préparation aux compétitions sportives internationales",
+      "Le sport comme droit universel et outil de cohésion nationale accessible à tous",
+      "La stratégie de divertissement pour détourner l'attention des problèmes",
+      "L'imitation des politiques sportives des pays socialistes"
+    ],
+    "bonneReponse": 1,
+    "explication": "Construire des infrastructures sportives partout incarnait l'idéal que le sport est un droit universel : chaque jeune Burkinabè, en ville ou au village, mérite un espace pour jouer et se développer.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_041",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal guidait la décision de Sankara de ne pas laisser sa famille s'enrichir grâce à son pouvoir ?",
+    "options": [
+      "La méfiance envers sa propre famille",
+      "L'intégrité absolue : le pouvoir n'est pas une ressource familiale mais une responsabilité publique",
+      "La stratégie pour éviter les accusations de népotisme",
+      "La conformité aux lois anti-corruption burkinabè"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara veillait à ce que sa famille ne tire aucun profit de son pouvoir, incarnant l'idéal que la fonction publique est une responsabilité collective, jamais un patrimoine familial.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_042",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Sankara exprimait-il en soutenant les mouvements de libération latino-américains ?",
+    "options": [
+      "L'expansion de l'influence burkinabè en Amérique latine",
+      "La solidarité universelle : la révolution burkinabè appartient à tous les peuples opprimés du monde",
+      "L'alignement sur Cuba et les pays marxistes d'Amérique latine",
+      "La stratégie diplomatique pour obtenir des alliés dans les forums internationaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voyait la révolution burkinabè comme une partie d'un mouvement mondial de libération. Sa solidarité avec les peuples latino-américains incarnait l'idéal que toutes les luttes contre l'oppression sont liées.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_043",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal la politique de Sankara sur le logement social exprimait-elle ?",
+    "options": [
+      "La spéculation immobilière comme moteur du développement urbain",
+      "Chaque famille burkinabè mérite un toit décent indépendamment de sa richesse",
+      "La privatisation du logement pour améliorer la qualité de construction",
+      "L'urbanisation rapide pour moderniser l'image du Burkina"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara lança des programmes de logements sociaux, incarnant l'idéal que le droit à un abri décent n'est pas un privilège réservé aux riches mais une condition de base de la dignité humaine.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_044",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Sankara portait-il dans sa conception du leadership révolutionnaire ?",
+    "options": [
+      "Le chef charismatique qui décide seul et que le peuple suit aveuglément",
+      "Le leader serviteur : celui qui dirige est au service du peuple, pas au-dessus de lui",
+      "Le dirigeant technique qui gère l'État comme une entreprise",
+      "Le président symbole qui représente la nation sans gouverner réellement"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara incarnait l'idéal du leader serviteur : le président n'est pas un maître mais le premier serviteur du peuple, qui lui doit des comptes et doit partager ses conditions de vie.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_045",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Sankara défendait-il sur la relation entre développement économique et liberté politique ?",
+    "options": [
+      "Le développement économique d'abord, les libertés politiques viendront ensuite",
+      "La liberté et le développement sont indissociables : on ne peut pas libérer économiquement un peuple politiquement opprimé",
+      "La liberté politique sans développement économique est une illusion bourgeoise",
+      "Le développement économique rend la liberté politique superflue"
+    ],
+    "bonneReponse": 1,
+    "explication": "Pour Sankara, émancipation politique et développement économique allaient de pair : un peuple économiquement dépendant n'est pas vraiment libre politiquement, et vice versa.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_046",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal guidait la vision de Sankara sur l'avenir des jeunes nations africaines indépendantes ?",
+    "options": [
+      "S'intégrer progressivement dans les structures économiques mondiales existantes",
+      "Construire des institutions solides et souveraines qui survivent aux individus qui les créent",
+      "Attendre l'émergence de leaders charismatiques pour conduire le développement",
+      "Copier les modèles de développement des pays asiatiques émergents"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait construire des institutions durables, portant l'idéal que la vraie révolution ne dépend pas d'un homme mais crée des structures solides qui continuent après lui.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_047",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal Sankara exprimait-il en créant la fête nationale du 4 août comme journée de travail collectif ?",
+    "options": [
+      "Remplacer les fêtes religieuses par des fêtes révolutionnaires laïques",
+      "Célébrer la révolution en travaillant ensemble plutôt qu'en défilant",
+      "Imposer le travail obligatoire le jour férié national",
+      "Créer une tradition burkinabè originale pour se distinguer des autres pays"
+    ],
+    "bonneReponse": 1,
+    "explication": "Faire du 4 août une journée de travail collectif national exprimait l'idéal que la révolution se célèbre en actes et non en paroles : construire ensemble est la meilleure façon d'honorer ses idéaux.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_048",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Sankara portait-il sur la corruption dans les partis politiques africains ?",
+    "options": [
+      "Accepter la corruption comme un mal nécessaire dans les systèmes politiques africains",
+      "Les partis doivent être au service du peuple et non des instruments d'enrichissement personnel de leurs leaders",
+      "Interdire tous les partis politiques pour éviter la corruption",
+      "Créer un parti unique discipliné pour contrôler la corruption"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara dénonçait les partis politiques africains devenus des machines à enrichir leurs leaders, portant l'idéal qu'une organisation politique doit être au service exclusif du peuple qu'elle prétend représenter.",
+    "citation": null
+  },
+  {
+    "id": "rdp_ideaux_049",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Sankara exprimait-il quand il disait que la révolution burkinabè appartenait au monde entier ?",
+    "options": [
+      "Le désir d'exporter militairement la révolution dans d'autres pays",
+      "L'universalité des idéaux de dignité et de justice qui transcendent les frontières nationales",
+      "La stratégie pour obtenir le soutien des révolutions étrangères",
+      "La prétention à diriger un mouvement révolutionnaire mondial"
+    ],
+    "bonneReponse": 1,
+    "explication": "En disant que la révolution burkinabè appartenait au monde, Sankara portait l'idéal que les valeurs de dignité, de justice et de souveraineté sont universelles et inspirent tous les peuples opprimés.",
+    "citation": "« Notre révolution est africaine mais ses idéaux appartiennent à l'humanité. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_ideaux_050",
+    "module": "rdp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal ultime la vie et la mort de Sankara incarnent-elles pour les générations suivantes ?",
+    "options": [
+      "Qu'un homme seul peut changer le monde par la force de sa volonté",
+      "Que les idéaux de justice et de dignité valent le sacrifice de sa propre vie",
+      "Que la révolution est condamnée à échouer face aux forces de l'impérialisme",
+      "Que les militaires sont les seuls capables de faire de vraies révolutions en Afrique"
+    ],
+    "bonneReponse": 1,
+    "explication": "La vie et le martyre de Sankara incarnent l'idéal suprême que certaines valeurs méritent d'être défendues au prix de sa propre vie, et que mourir pour ses idéaux leur donne une immortalité.",
+    "citation": "« On peut tuer un homme mais on ne peut pas tuer ses idées. » — Thomas Sankara"
+  }
+]

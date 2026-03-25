@@ -1,0 +1,802 @@
+[
+  {
+    "id": "rpp_ideaux_f1",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Qui a proclamé la Révolution Progressiste Populaire au Burkina Faso ?",
+    "options": [
+      "Blaise Compaoré",
+      "Roch Kaboré",
+      "Ibrahim Traoré",
+      "Paul-Henri Damiba"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le Capitaine Ibrahim Traoré a pris le pouvoir le 30 septembre 2022 et proclamé la Révolution Progressiste Populaire.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_f2",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "En quelle année la Révolution Progressiste Populaire a-t-elle été proclamée ?",
+    "options": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "bonneReponse": 3,
+    "explication": "La RPP (Révolution Progressiste Populaire) a été officiellement proclamée le 1er avril 2025 à Ouagadougou par le Capitaine Ibrahim Traoré.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_f3",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal central lie la RPP à la RDP de Sankara ?",
+    "options": [
+      "La recherche d'aide étrangère",
+      "La souveraineté nationale et la dignité du peuple burkinabè",
+      "L'intégration économique régionale",
+      "La neutralité militaire"
+    ],
+    "bonneReponse": 1,
+    "explication": "Comme Sankara, Ibrahim Traoré place la souveraineté nationale et la dignité du peuple burkinabè au cœur de la révolution.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_f4",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Contre quelle présence militaire étrangère la RPP a-t-elle pris position ?",
+    "options": [
+      "La présence américaine",
+      "La présence chinoise",
+      "La présence française (forces Barkhane)",
+      "La présence russe"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le gouvernement de transition a demandé le retrait des forces françaises Barkhane du territoire burkinabè, revendiquant la souveraineté militaire.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_f5",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel contexte sécuritaire a précipité l'avènement de la RPP ?",
+    "options": [
+      "Une guerre civile entre ethnies",
+      "La montée du terrorisme jihadiste et l'incapacité du régime civil à y répondre",
+      "Une crise économique due aux sanctions",
+      "Un conflit frontalier avec le Mali"
+    ],
+    "bonneReponse": 1,
+    "explication": "La montée en puissance des groupes armés terroristes et l'incapacité du régime précédent à sécuriser le territoire ont conduit au changement de pouvoir.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_f6",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel symbole visuel la RPP partage-t-elle avec la RDP de Sankara ?",
+    "options": [
+      "Le béret rouge",
+      "Le poing levé",
+      "Les couleurs rouge-vert-jaune et l'étoile rouge",
+      "La kalachnikov"
+    ],
+    "bonneReponse": 2,
+    "explication": "La RPP conserve les couleurs révolutionnaires rouge-vert-jaune et l'étoile rouge, symboles hérités directement de la RDP de Sankara.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_m1",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quelle décision diplomatique majeure Traoré a-t-il prise en rupture avec la Françafrique ?",
+    "options": [
+      "Fermeture de l'ambassade du Burkina à Paris",
+      "Expulsion de l'ambassadeur de France et fin des accords de défense avec Paris",
+      "Adhésion à l'Union Africaine",
+      "Nationalisation des mines françaises"
+    ],
+    "bonneReponse": 1,
+    "explication": "Traoré a mis fin aux accords de défense avec la France et expulsé l'ambassadeur français, marquant une rupture nette avec la Françafrique.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_m2",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Avec quels nouveaux partenaires le Burkina Faso sous Traoré a-t-il renforcé ses liens ?",
+    "options": [
+      "Les États-Unis et le Royaume-Uni",
+      "La Russie et les pays du Sud Global",
+      "La Chine uniquement",
+      "Le Brésil et l'Argentine"
+    ],
+    "bonneReponse": 1,
+    "explication": "Traoré a diversifié les partenariats en se rapprochant de la Russie, du Mali, du Niger et d'autres nations du Sud Global dans une logique de coopération Sud-Sud.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_m3",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Que représente l'Alliance des États du Sahel (AES) dans le cadre de la RPP ?",
+    "options": [
+      "Une organisation humanitaire",
+      "Une alliance militaire et politique entre Burkina, Mali et Niger pour une souveraineté collective",
+      "Un accord commercial avec la CEDEAO",
+      "Une union monétaire sahélienne"
+    ],
+    "bonneReponse": 1,
+    "explication": "L'AES regroupe le Burkina Faso, le Mali et le Niger dans une alliance de souveraineté collective face aux menaces terroristes et à la pression des puissances occidentales.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_m4",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "En quoi la RPP s'inscrit-elle dans la continuité idéologique de la RDP ?",
+    "options": [
+      "Elle reprend exactement les mêmes politiques",
+      "Elle prolonge les idéaux de souveraineté, d'autosuffisance et de panafricanisme initiés par Sankara",
+      "Elle copie le modèle économique de la RDP",
+      "Elle n'a aucun lien avec la RDP"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP se réclame explicitement de l'héritage sankariste : souveraineté nationale, refus de la tutelle étrangère, panafricanisme et développement par les ressources locales.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_m5",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quelle politique de mobilisation populaire la RPP a-t-elle lancée pour la défense du territoire ?",
+    "options": [
+      "Le recrutement massif de soldats professionnels",
+      "La création des Volontaires pour la Défense de la Patrie (VDP)",
+      "L'appel à des mercenaires étrangers",
+      "La conscription militaire obligatoire"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les VDP sont des civils volontaires formés pour soutenir l'armée régulière dans la lutte contre les groupes armés terroristes, dans l'esprit des CDR de Sankara.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_m6",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel est le principal défi que la RPP doit relever par rapport à la RDP de Sankara ?",
+    "options": [
+      "La question de la langue nationale",
+      "Concilier l'idéal révolutionnaire avec l'urgence sécuritaire face au terrorisme",
+      "Le manque de ressources minières",
+      "L'absence de soutien populaire"
+    ],
+    "bonneReponse": 1,
+    "explication": "Contrairement à Sankara qui gouverna dans un contexte plus stable, Traoré doit mener une révolution tout en faisant face à une crise terroriste majeure dans le Sahel.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_d1",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "En quoi la RPP représente-t-elle une 'Partie 2' de la RDP plutôt qu'une simple répétition ?",
+    "options": [
+      "Elle copie identiquement les politiques de Sankara",
+      "Elle adapte les idéaux sankaristes au contexte du 21e siècle : terrorisme, multilatéralisme et ère numérique",
+      "Elle rejette l'héritage de Sankara",
+      "Elle est uniquement militaire sans contenu idéologique"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP actualise l'idéologie sankariste : même socle (souveraineté, panafricanisme), mais nouveaux défis (terrorisme sahélien, recomposition géopolitique mondiale, ère numérique).",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_d2",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quelle tension idéologique la RPP doit-elle gérer concernant la démocratie ?",
+    "options": [
+      "Entre islam et laïcité",
+      "Entre légitimité révolutionnaire populaire et exigences démocratiques formelles des institutions internationales",
+      "Entre ethnicité et nationalisme",
+      "Entre tradition et modernité"
+    ],
+    "bonneReponse": 1,
+    "explication": "Comme Sankara en son temps, Traoré gouverne par transition militaire, créant une tension entre la légitimité populaire révolutionnaire et les normes démocratiques formelles exigées par la communauté internationale.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_d3",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Pourquoi l'AES (Alliance des États du Sahel) peut-elle être vue comme un héritage du panafricanisme sankariste ?",
+    "options": [
+      "Car Sankara avait créé une alliance similaire",
+      "Car elle concrétise l'idée sankariste d'une résistance africaine collective face aux ingérences extérieures",
+      "Car elle utilise le même nom qu'une organisation de Sankara",
+      "Car elle est financée par des fonds créés sous Sankara"
+    ],
+    "bonneReponse": 1,
+    "explication": "L'AES incarne la vision de Sankara d'une Afrique unie résistant collectivement aux pressions extérieures, appliquée au contexte sahélien du 21e siècle.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_d4",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel risque historique la RPP doit-elle éviter pour ne pas reproduire la fin tragique de la RDP ?",
+    "options": [
+      "Le risque d'une invasion étrangère",
+      "Le risque de divisions internes et de trahisons au sein même du mouvement révolutionnaire",
+      "Le risque d'une famine nationale",
+      "Le risque d'une révolution culturelle excessive"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP s'est terminée par l'assassinat de Sankara par son propre compagnon Blaise Compaoré. La RPP doit préserver l'unité interne pour éviter ce scénario de trahison fratricide.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_d5",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Comment la RPP utilise-t-elle la mémoire de Sankara comme outil politique et idéologique ?",
+    "options": [
+      "Elle évite de mentionner Sankara pour se distinguer",
+      "Elle instrumentalise sa figure pour légitimer la révolution actuelle et mobiliser la jeunesse burkinabè",
+      "Elle a officiellement condamné certaines politiques de Sankara",
+      "Elle réserve la mémoire de Sankara aux cérémonies officielles uniquement"
+    ],
+    "bonneReponse": 1,
+    "explication": "Traoré et la RPP invoquent régulièrement Sankara comme source d'inspiration et de légitimité, utilisant sa popularité pour mobiliser la jeunesse et justifier les ruptures avec l'ordre ancien.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_d6",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "En quoi la question des ressources minières est-elle centrale dans la logique de souveraineté de la RPP ?",
+    "options": [
+      "Le Burkina n'a pas de ressources minières significatives",
+      "La RPP cherche à reprendre le contrôle des ressources (or, manganèse) exploitées par des multinationales étrangères pour financer le développement local",
+      "La RPP veut vendre plus de minerais à l'Occident",
+      "Les mines sont nationalisées depuis la RDP"
+    ],
+    "bonneReponse": 1,
+    "explication": "Comme Sankara voulait valoriser les ressources locales, la RPP entend reprendre le contrôle des mines d'or et de manganèse pour que leur exploitation bénéficie d'abord au peuple burkinabè.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_001",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Que signifie l'acronyme RPP ?",
+    "options": [
+      "Révolution Progressiste Populaire",
+      "Rassemblement du Peuple du Burkina",
+      "République Populaire du Progrès",
+      "Révolution du Peuple et du Progrès"
+    ],
+    "bonneReponse": 0,
+    "explication": "La RPP (Révolution Progressiste Populaire) a été officiellement proclamée le 1er avril 2025 à Ouagadougou, sous la direction du Capitaine Ibrahim Traoré.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_002",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel est le principal idéal affiché par la RPP ?",
+    "options": [
+      "L'intégration à l'Union Européenne",
+      "La souveraineté totale du Burkina Faso",
+      "Le retour à la démocratie multipartite",
+      "L'union avec le Mali et le Niger"
+    ],
+    "bonneReponse": 1,
+    "explication": "La souveraineté totale — politique, économique, militaire et culturelle — est l'idéal central de la RPP, rejetant toute tutelle étrangère.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_003",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal de la RPP rappelle directement Thomas Sankara ?",
+    "options": [
+      "La privatisation des entreprises d'État",
+      "Le panafricanisme et la dignité africaine",
+      "L'alignement avec les puissances occidentales",
+      "La création d'une monnaie burkinabè"
+    ],
+    "bonneReponse": 1,
+    "explication": "Comme Sankara, la RPP prône un panafricanisme fort et la dignité africaine, refusant l'humiliation et la dépendance vis-à-vis des puissances étrangères.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_004",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Comment la RPP définit-elle la liberté pour le Burkina Faso ?",
+    "options": [
+      "La liberté de choisir ses partenaires économiques sans contrainte",
+      "La liberté d'expression totale dans les médias",
+      "La liberté de circuler dans l'espace CEDEAO",
+      "La liberté de pratiquer toutes les religions"
+    ],
+    "bonneReponse": 0,
+    "explication": "Pour la RPP, la liberté signifie pouvoir choisir ses partenaires — militaires, économiques, diplomatiques — sans pression ni diktat extérieur.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_005",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal guide la politique sécuritaire de la RPP ?",
+    "options": [
+      "La sous-traitance de la sécurité aux forces étrangères",
+      "La reconquête du territoire par les forces burkinabè",
+      "La neutralité armée face aux groupes jihadistes",
+      "La diplomatie comme seul outil de paix"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP affiche l'idéal de reconquérir le territoire national par les propres forces du Burkina, avec l'appui de nouveaux partenaires choisis librement.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_006",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Que représente la création de l'Alliance des États du Sahel (AES) pour la RPP ?",
+    "options": [
+      "Un simple accord commercial entre trois pays",
+      "La concrétisation de l'idéal d'unité africaine et de solidarité sahélienne",
+      "Un traité militaire sous tutelle russe",
+      "Une alternative à l'Union Africaine"
+    ],
+    "bonneReponse": 1,
+    "explication": "L'AES (Burkina, Mali, Niger) incarne pour la RPP l'idéal d'une solidarité africaine concrète face aux défis communs, loin des organisations perçues comme inféodées à l'Occident.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_007",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal économique porte la RPP ?",
+    "options": [
+      "L'intégration au marché mondial libéral",
+      "La maîtrise des ressources naturelles au profit du peuple burkinabè",
+      "La privatisation des mines d'or",
+      "L'aide internationale comme moteur du développement"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP défend la souveraineté économique : les ressources du Burkina (or, coton, manganèse) doivent profiter au peuple burkinabè et non aux multinationales étrangères.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_008",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel rôle la RPP assigne-t-elle au peuple dans sa révolution ?",
+    "options": [
+      "Un rôle passif d'observateur des décisions gouvernementales",
+      "Un rôle actif de mobilisation et de défense de la patrie",
+      "Un rôle limité aux élections locales",
+      "Un rôle exclusivement économique de producteur"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP mobilise le peuple activement : création des VDP (Volontaires pour la Défense de la Patrie), appel à la résistance patriotique, participation citoyenne à l'effort de guerre.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_009",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Comment la RPP conçoit-elle la relation avec la France ?",
+    "options": [
+      "Comme un partenariat d'égal à égal à maintenir",
+      "Comme une rupture nécessaire avec une relation néocoloniale",
+      "Comme une alliance militaire indispensable",
+      "Comme un modèle culturel à suivre"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP a rompu avec la France, expulsé l'ambassadeur, fermé les bases militaires françaises et suspendu RFI/France 24, considérant cette relation comme néocoloniale et humiliante.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_010",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal culturel promeut la RPP ?",
+    "options": [
+      "L'adoption du modèle culturel occidental",
+      "La valorisation de l'identité et des cultures burkinabè",
+      "La promotion exclusive de la langue française",
+      "L'ouverture totale aux influences étrangères"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP valorise les cultures, langues et traditions burkinabè comme socle de l'identité nationale, en réaction à des décennies de domination culturelle étrangère.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_011",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quelle continuité idéologique la RPP revendique-t-elle explicitement ?",
+    "options": [
+      "Avec le régime de Blaise Compaoré",
+      "Avec la Révolution Démocratique et Populaire de Thomas Sankara",
+      "Avec le mouvement Mouvement du Peuple pour le Progrès (MPP)",
+      "Avec la Première République de Maurice Yaméogo"
+    ],
+    "bonneReponse": 1,
+    "explication": "Ibrahim Traoré se réclame explicitement de l'héritage de Sankara : même rejet de l'impérialisme, même appel à la dignité africaine, portraits de Sankara affichés dans les institutions.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_012",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel est l'idéal de la RPP concernant l'éducation ?",
+    "options": [
+      "Former des élites orientées vers l'étranger",
+      "Former des citoyens patriotes au service du développement national",
+      "Privatiser entièrement le système éducatif",
+      "Adopter les programmes éducatifs français"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP vise une éducation patriotique formant des burkinabè fiers de leur identité et engagés pour le développement de leur pays, rompant avec les curricula hérités de la colonisation.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_013",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Comment Ibrahim Traoré justifie-t-il le recours à de nouveaux partenaires militaires ?",
+    "options": [
+      "Par idéologie communiste",
+      "Par la nécessité souveraine de choisir librement ses alliés pour la sécurité",
+      "Pour plaire à la Russie",
+      "Pour rejoindre un bloc militaire mondial"
+    ],
+    "bonneReponse": 1,
+    "explication": "Traoré justifie le partenariat avec Wagner/Russia par la souveraineté : tout État a le droit de choisir ses partenaires de sécurité sans devoir de compte à des puissances coloniales.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_014",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal de justice sociale porte la RPP ?",
+    "options": [
+      "La méritocratie pure sans filet social",
+      "Une redistribution des richesses nationales au profit des populations les plus vulnérables",
+      "La priorité absolue aux investisseurs étrangers",
+      "L'austérité budgétaire imposée par le FMI"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP prône une redistribution juste des ressources nationales, en particulier les revenus miniers, pour financer les services publics et réduire les inégalités criantes.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_015",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quelle posture diplomatique incarne l'idéal de la RPP sur la scène internationale ?",
+    "options": [
+      "L'alignement sur les positions américaines",
+      "Le non-alignement et la multipolarité",
+      "L'intégration dans l'OTAN africaine",
+      "La neutralité absolue dans tous les conflits"
+    ],
+    "bonneReponse": 1,
+    "explication": "Comme Sankara à l'ONU en 1984, la RPP prône un non-alignement assumé et la multipolarité : traiter avec tous les partenaires sur pied d'égalité, sans vassalité.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_016",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel symbole fort la RPP utilise-t-elle pour légitimer son action ?",
+    "options": [
+      "Le portrait de Che Guevara",
+      "Le portrait et la mémoire de Thomas Sankara",
+      "Le drapeau de l'Union Soviétique",
+      "Les couleurs du parti CNRP"
+    ],
+    "bonneReponse": 1,
+    "explication": "Ibrahim Traoré affiche le portrait de Sankara dans les institutions officielles, se positionnant comme héritier spirituel et politique du 'père de la révolution burkinabè'.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_017",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Pour la RPP, que représente la crise sécuritaire actuelle au fond ?",
+    "options": [
+      "Un simple problème criminel à résoudre par la police",
+      "Le fruit de décennies de mauvaise gouvernance et de dépendance néocoloniale",
+      "Une guerre de religion entre chrétiens et musulmans",
+      "Un conflit tribal entre ethnies burkinabè"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP analyse la crise jihadiste comme la conséquence de la mauvaise gouvernance post-Sankara, de la corruption et de la dépendance à des partenaires qui n'avaient pas l'intérêt du Burkina à cœur.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_018",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal de paix à long terme défend la RPP ?",
+    "options": [
+      "Une paix négociée immédiatement avec les groupes armés",
+      "Une paix durable fondée sur la reconquête territoriale et le développement souverain",
+      "Une paix garantie par l'ONU avec des casques bleus",
+      "Une paix par la capitulation face aux revendications jihadistes"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP conçoit la paix durable comme le résultat d'une double victoire : militaire (reconquête du territoire) et économique (développement souverain réduisant la pauvreté qui alimente le jihadisme).",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_019",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal Ibrahim Traoré partage-t-il explicitement avec Thomas Sankara ?",
+    "options": [
+      "La création d'un parti unique pour gouverner le Burkina",
+      "Le refus de toute présence militaire étrangère sur le sol burkinabè",
+      "La privatisation des entreprises publiques pour moderniser l'économie",
+      "L'intégration dans les structures de la Françafrique"
+    ],
+    "bonneReponse": 1,
+    "explication": "Traoré, comme Sankara, a expulsé les forces militaires étrangères du Burkina, incarnant l'idéal partagé que la souveraineté militaire est une condition indispensable de la vraie indépendance.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_020",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal la RPP exprime-t-elle en soutenant la création d'industries de transformation locales ?",
+    "options": [
+      "Attirer des investisseurs étrangers pour développer l'industrie burkinabè",
+      "Transformer les matières premières localement pour que la valeur ajoutée reste au Burkina",
+      "Exporter les matières premières brutes pour maximiser les volumes vendus",
+      "Importer des produits manufacturés moins chers qu'une production locale"
+    ],
+    "bonneReponse": 1,
+    "explication": "Développer la transformation locale exprime l'idéal de souveraineté économique : un pays qui exporte ses minerais bruts et importe les produits finis reste une colonie économique même s'il est politiquement indépendant.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_021",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Ibrahim Traoré exprime-t-il en se référant régulièrement à Sankara dans ses discours ?",
+    "options": [
+      "La nostalgie d'un passé révolutionnaire idéalisé",
+      "La continuité historique : la RPP s'inscrit dans le même mouvement de libération commencé en 1983",
+      "La stratégie pour mobiliser la base sankariste comme soutien politique",
+      "La volonté de gouverner exactement comme Sankara sans adaptation au contexte actuel"
+    ],
+    "bonneReponse": 1,
+    "explication": "Se référer à Sankara exprime l'idéal de continuité révolutionnaire : la RPP n'est pas une aventure personnelle de Traoré mais la reprise d'un mouvement historique de libération du peuple burkinabè.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_022",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal la RPP défend-elle sur la formation des jeunes officiers militaires ?",
+    "options": [
+      "Les envoyer dans les meilleures académies militaires occidentales",
+      "Former des officiers patriotes enracinés dans la réalité burkinabè et dévoués à la défense du peuple",
+      "Recruter des mercenaires expérimentés comme instructeurs pour former rapidement l'armée",
+      "Copier les doctrines militaires russes adaptées au contexte sahélien"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP défend l'idéal d'une armée nationale authentique : des officiers qui comprennent leur pays, aiment leur peuple et se battent pour lui, pas des techniciens militaires formés dans des académies étrangères.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_023",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal la RPP exprime-t-elle en cherchant à développer l'agriculture vivrière ?",
+    "options": [
+      "L'exportation agricole pour générer des devises étrangères",
+      "La souveraineté alimentaire : le Burkina doit nourrir son peuple par sa propre production",
+      "L'adoption des OGM et des intrants chimiques pour moderniser l'agriculture",
+      "L'intégration dans les chaînes d'approvisionnement alimentaires mondiales"
+    ],
+    "bonneReponse": 1,
+    "explication": "Développer l'agriculture vivrière exprime l'idéal sankariste de souveraineté alimentaire : un peuple qui ne peut pas se nourrir lui-même reste otage de ceux qui contrôlent son alimentation.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_024",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal commun lie la RPP burkinabè aux juntes militaires du Mali et du Niger ?",
+    "options": [
+      "L'idéologie marxiste-léniniste comme doctrine commune",
+      "Le rejet de la tutelle étrangère et la revendication d'une souveraineté africaine réelle",
+      "L'alliance militaire contre la CEDEAO perçue comme ennemie",
+      "Le projet de créer un seul État sahélien unifié"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP, comme les régimes malien et nigérien, est animée par l'idéal commun de souveraineté réelle : les Africains doivent décider eux-mêmes de leur destin sans tutelle ni ingérence de puissances étrangères.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_025",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal guide la vision de la RPP sur l'avenir de la zone franc CFA ?",
+    "options": [
+      "Le maintien du CFA comme garantie de stabilité monétaire",
+      "La sortie progressive vers une monnaie africaine souveraine contrôlée par les Africains",
+      "L'adoption immédiate du dollar comme monnaie de réserve alternative",
+      "L'intégration dans la zone euro pour bénéficier de sa stabilité"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP voit dans le franc CFA un symbole de dépendance monétaire néocoloniale, portant l'idéal d'une souveraineté monétaire africaine : les Africains doivent contrôler leur propre monnaie et politique monétaire.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_026",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal Ibrahim Traoré exprime-t-il en parlant de 'panafricanisme de résultats' ?",
+    "options": [
+      "Un panafricanisme purement symbolique et rhétorique sans actions concrètes",
+      "Un panafricanisme qui se traduit en actes concrets : unités militaires communes, économies intégrées, diplomatie coordonnée",
+      "Un panafricanisme centré sur la création d'institutions continentales formelles",
+      "Un panafricanisme culturel axé sur la valorisation des identités africaines"
+    ],
+    "bonneReponse": 1,
+    "explication": "Traoré parle d'un panafricanisme concret qui produit des résultats mesurables : l'AES en est l'exemple, avec des coopérations militaires, économiques et diplomatiques réelles entre les trois pays.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_027",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal la RPP incarne-t-elle en créant des unités militaires mixtes armée-VDP ?",
+    "options": [
+      "La réduction des coûts militaires en utilisant des civils moins payés",
+      "La défense populaire : quand le peuple se défend lui-même, il défend vraiment sa patrie",
+      "La stratégie pour compenser le manque d'équipements militaires modernes",
+      "La conformité aux doctrines de guerre asymétrique recommandées par les experts"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les unités mixtes armée-VDP incarnent l'idéal de défense populaire : une nation où le peuple lui-même s'arme pour défendre ses terres et ses familles est plus difficile à vaincre qu'une armée professionnelle isolée.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_028",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal la RPP défend-elle sur l'aide internationale au développement ?",
+    "options": [
+      "L'accepter sans conditions pour maximiser les ressources disponibles",
+      "Préférer la coopération Sud-Sud qui respecte la souveraineté à l'aide Nord-Sud conditionnelle",
+      "La refuser totalement pour éviter toute dépendance extérieure",
+      "L'accepter uniquement des pays partageant l'idéologie révolutionnaire"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP préfère la coopération Sud-Sud, portant l'idéal que les partenariats entre pays du Sud se font entre égaux sans conditionnalités humiliantes, contrairement à l'aide des pays du Nord souvent assortie d'exigences politiques.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_029",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal guide la vision de la RPP sur la transition vers un régime civil ?",
+    "options": [
+      "Rester au pouvoir indéfiniment pour protéger la révolution",
+      "Créer les conditions d'une vraie démocratie populaire avant de passer le pouvoir à des civils élus",
+      "Organiser des élections rapidement pour satisfaire la communauté internationale",
+      "Transférer le pouvoir aux partis politiques existants dès la stabilisation sécuritaire"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP affirme vouloir créer les conditions d'une vraie démocratie — sécurité, éducation civique, institutions solides — avant de transférer le pouvoir, portant l'idéal que des élections sans ces conditions ne sont que des simulacres.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_030",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel idéal la RPP exprime-t-elle en valorisant la culture et les langues locales burkinabè ?",
+    "options": [
+      "Le rejet du français et de toute influence culturelle étrangère",
+      "La fierté de l'identité burkinabè : les cultures locales sont des richesses à célébrer, pas des handicaps à surmonter",
+      "La stratégie de différenciation culturelle pour renforcer le nationalisme",
+      "La conformité aux recommandations de l'UNESCO sur la diversité culturelle"
+    ],
+    "bonneReponse": 1,
+    "explication": "Valoriser les cultures locales exprime l'idéal de fierté identitaire : un peuple qui a honte de sa langue et de sa culture est un peuple colonisé dans sa tête, et la vraie révolution commence par la libération mentale.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_031",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel idéal Ibrahim Traoré exprime-t-il en rencontrant régulièrement des chefs de communautés affectées par la guerre ?",
+    "options": [
+      "La surveillance des populations pour détecter les sympathisants jihadistes",
+      "La proximité avec le peuple souffrant : un dirigeant révolutionnaire ne gouverne pas depuis son bureau",
+      "La stratégie de communication pour maintenir son image populaire",
+      "L'obligation protocolaire de consultation des notables locaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "Rencontrer les communautés affectées exprime l'idéal de proximité avec le peuple souffrant, hérité de Sankara : le dirigeant révolutionnaire doit voir de ses propres yeux la réalité de ceux qu'il prétend servir.",
+    "citation": null
+  },
+  {
+    "id": "rpp_ideaux_032",
+    "module": "rpp",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel idéal la RPP incarne-t-elle en cherchant à ne pas reproduire les erreurs de la RDP de 1983-1987 ?",
+    "options": [
+      "Éviter tout lien avec l'héritage de Sankara pour se distinguer",
+      "Apprendre du passé : préserver l'unité interne et éviter les trahisons qui ont détruit la RDP",
+      "Gouverner plus longuement que Sankara pour consolider la révolution",
+      "Éviter les réformes trop radicales qui avaient provoqué des oppositions sous Sankara"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP tire les leçons de la fin tragique de la RDP, incarnant l'idéal que la vigilance contre les divisions internes et les trahisons est une condition de survie de toute révolution populaire.",
+    "citation": null
+  }
+]

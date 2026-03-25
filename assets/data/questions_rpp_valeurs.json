@@ -1,0 +1,642 @@
+[
+  {
+    "id": "rpp_v_001",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quel est le nom complet de la révolution d'Ibrahim Traoré ?",
+    "options": [
+      "Révolution Populaire du Peuple (RPP)",
+      "Révolution Progressiste Populaire (RPP)",
+      "Rassemblement Patriotique du Peuple (RPP)",
+      "Réconciliation et Progrès Populaire (RPP)"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le Mouvement Patriotique pour la Sauvegarde et la Restauration (MPSR-2) du Capitaine Ibrahim Traoré incarne la Révolution Progressiste Populaire (RPP).",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_002",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur centrale Ibrahim Traoré met-il en avant pour le Burkina Faso ?",
+    "options": [
+      "L'intégration économique régionale",
+      "La dignité nationale et la souveraineté",
+      "La coopération militaire avec les pays occidentaux",
+      "La privatisation des entreprises publiques"
+    ],
+    "bonneReponse": 1,
+    "explication": "Ibrahim Traoré place la dignité nationale et la souveraineté au cœur de son projet politique, refusant toute ingérence étrangère dans les affaires burkinabè.",
+    "citation": "« Le peuple du Burkina est debout. » — Ibrahim Traoré"
+  },
+  {
+    "id": "rpp_v_003",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Comment s'appellent les volontaires civils mobilisés par la RPP pour la défense nationale ?",
+    "options": [
+      "Comités de Défense de la Révolution (CDR)",
+      "Brigades Patriotiques Burkinabè (BPB)",
+      "Volontaires pour la Défense de la Patrie (VDP)",
+      "Milices Populaires Révolutionnaires (MPR)"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les VDP (Volontaires pour la Défense de la Patrie) sont des civils formés et armés pour défendre leurs villages contre les groupes armés terroristes, dans l'esprit des CDR de Sankara.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_004",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle alliance régionale le Burkina a-t-il formée avec le Mali et le Niger ?",
+    "options": [
+      "Alliance des Pays du Sahel (APS)",
+      "Alliance des États du Sahel (AES)",
+      "Confédération Sahélienne Africaine (CSA)",
+      "Union des Peuples du Sahel (UPS)"
+    ],
+    "bonneReponse": 1,
+    "explication": "L'Alliance des États du Sahel (AES) fut créée en 2023 par le Burkina Faso, le Mali et le Niger, trois pays dirigés par des gouvernements de transition partageant des visions souverainistes.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_005",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle décision majeure Ibrahim Traoré prit-il concernant la présence militaire française au Burkina ?",
+    "options": [
+      "Il invita davantage de troupes françaises",
+      "Il maintint la coopération franco-burkinabè inchangée",
+      "Il expulsa les forces militaires françaises (opération Sabre/Barkhane)",
+      "Il demanda une médiation française pour le conflit sécuritaire"
+    ],
+    "bonneReponse": 2,
+    "explication": "En 2023, Ibrahim Traoré expulsa les forces spéciales françaises présentes au Burkina Faso, mettant fin à des décennies de présence militaire française et marquant une rupture symbolique avec la Françafrique.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_006",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle fut la position de la RPP envers les médias français RFI et France 24 ?",
+    "options": [
+      "Coopération renforcée avec ces médias",
+      "Neutralité et liberté totale de diffusion",
+      "Suspension puis fermeture de leurs diffusions au Burkina Faso",
+      "Rachat de leurs fréquences par l'État burkinabè"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le gouvernement de transition suspendit puis ferma définitivement les diffusions de RFI et France 24 au Burkina Faso, les accusant de diffuser des informations nuisant à la sécurité nationale.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_007",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Vers quel nouveau partenaire stratégique le Burkina Faso s'est-il tourné sous la RPP ?",
+    "options": [
+      "La Chine exclusivement",
+      "Les États-Unis",
+      "La Russie et d'autres partenaires du Sud Global",
+      "L'Union Européenne"
+    ],
+    "bonneReponse": 2,
+    "explication": "Dans le cadre de la rupture avec la Françafrique, le Burkina Faso a diversifié ses partenariats vers la Russie (Wagner/Africa Corps), mais aussi vers d'autres pays du Sud Global dans une logique multipolaire.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_008",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Comment Ibrahim Traoré justifie-t-il la rupture avec les partenaires occidentaux traditionnels ?",
+    "options": [
+      "Par des raisons purement économiques",
+      "Par la nécessité de diversifier les partenariats pour une vraie souveraineté",
+      "Par idéologie communiste",
+      "Par la pression de la Russie"
+    ],
+    "bonneReponse": 1,
+    "explication": "Traoré argue que les partenariats traditionnels n'ont pas permis au Burkina de résoudre ses problèmes sécuritaires ni son développement. La diversification des partenaires est présentée comme une exigence de souveraineté.",
+    "citation": "« Nous ne sommes contre personne, nous sommes pour le Burkina. » — Ibrahim Traoré"
+  },
+  {
+    "id": "rpp_v_009",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle organisation internationale le Burkina, le Mali et le Niger ont-ils quittée en 2024 ?",
+    "options": [
+      "L'Union Africaine",
+      "La CEDEAO (Communauté Économique des États de l'Afrique de l'Ouest)",
+      "L'ONU",
+      "La Zone Franc CFA"
+    ],
+    "bonneReponse": 1,
+    "explication": "En janvier 2024, le Burkina Faso, le Mali et le Niger ont officiellement annoncé leur retrait de la CEDEAO, l'accusant d'être un instrument des puissances étrangères contre les peuples africains.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_010",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle est la position de la RPP sur la gestion des ressources minières du Burkina ?",
+    "options": [
+      "Maintien des contrats miniers avec les multinationales étrangères",
+      "Nationalisation totale et immédiate de toutes les mines",
+      "Révision des contrats miniers pour augmenter la part revenant à l'État et au peuple burkinabè",
+      "Arrêt de toute exploitation minière"
+    ],
+    "bonneReponse": 2,
+    "explication": "La RPP entend renégocier et réviser les contrats miniers pour que les richesses du sous-sol burkinabè (or notamment) profitent davantage au peuple, dans la continuité des idéaux sankaristes.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_011",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Comment la RPP positionne-t-elle son action par rapport au panafricanisme ?",
+    "options": [
+      "Elle rejette le panafricanisme comme idéologie dépassée",
+      "Elle se revendique du panafricanisme mais de manière purement symbolique",
+      "Elle incarne un panafricanisme d'action : unité sahélienne, rupture avec la Françafrique, solidarité africaine",
+      "Elle préfère le bilatéralisme au panafricanisme"
+    ],
+    "bonneReponse": 2,
+    "explication": "La RPP pratique un panafricanisme concret : création de l'AES, soutien mutuel entre pays souverainistes africains, références explicites à Sankara, Nkrumah et Lumumba.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_012",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle est la signification symbolique du portrait de Sankara dans les institutions de la RPP ?",
+    "options": [
+      "Un hommage purement décoratif sans lien idéologique",
+      "La revendication explicite d'une continuité révolutionnaire entre la RDP et la RPP",
+      "Une stratégie de communication sans contenu politique",
+      "Un choix personnel d'Ibrahim Traoré sans signification officielle"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le portrait de Sankara affiché dans les ministères et institutions burkinabè sous la RPP est un acte politique fort signifiant que la RPP se revendique comme l'héritière et la continuatrice de la RDP.",
+    "citation": "« Sankara ne nous a pas quittés, il vit dans nos actes. »"
+  },
+  {
+    "id": "rpp_v_013",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur Ibrahim Traoré exprime-t-il en refusant de porter des uniformes militaires chargés de décorations ?",
+    "options": [
+      "La simplicité militaire réglementaire",
+      "L'humilité et le refus des signes ostentatoires du pouvoir militaire",
+      "La rupture avec les traditions de l'armée burkinabè",
+      "La stratégie de communication pour paraître accessible"
+    ],
+    "bonneReponse": 1,
+    "explication": "Traoré apparaît souvent en tenue sobre, exprimant la valeur d'humilité héritée de Sankara : le chef révolutionnaire ne se distingue pas par ses médailles mais par ses actes au service du peuple.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_014",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur la RPP exprime-t-elle en intégrant des femmes dans les VDP ?",
+    "options": [
+      "La nécessité militaire face au manque de combattants",
+      "L'égalité réelle : défendre la patrie est un droit et un devoir pour toutes et tous",
+      "La conformité aux résolutions internationales sur les femmes et la paix",
+      "La stratégie de communication pour l'image internationale du Burkina"
+    ],
+    "bonneReponse": 1,
+    "explication": "Inclure les femmes dans les VDP exprime la valeur d'égalité concrète : si la patrie appartient à tous, sa défense est aussi l'affaire de toutes.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_015",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur la RPP incarne-t-elle en honorant solennellement les soldats tombés au combat ?",
+    "options": [
+      "La propagande militariste pour recruter plus de combattants",
+      "La reconnaissance et la gratitude : ceux qui sacrifient leur vie méritent d'être honorés par la nation",
+      "L'obligation protocolaire des gouvernements en temps de guerre",
+      "La stratégie pour maintenir le moral des troupes en campagne"
+    ],
+    "bonneReponse": 1,
+    "explication": "Honorer les martyrs exprime la valeur de reconnaissance : une société qui demande des sacrifices à ses membres leur doit une gratitude sincère et permanente, pas seulement en temps de guerre.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_016",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur Ibrahim Traoré exprime-t-il en s'adressant directement au peuple dans des discours enflammés ?",
+    "options": [
+      "La démagogie populiste pour manipuler l'opinion",
+      "La conviction que le peuple mérite d'être informé et mobilisé directement par son dirigeant",
+      "La stratégie de communication politique importée d'autres révolutions",
+      "L'obligation de rendre compte aux citoyens dans un régime démocratique"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les discours directs de Traoré au peuple expriment la valeur de conviction partagée : le dirigeant révolutionnaire croit en son peuple et le traite comme un acteur conscient, pas comme un suiveur passif.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_017",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur la RPP défend-elle en cherchant à former des médecins et enseignants burkinabè en nombre ?",
+    "options": [
+      "La réduction des coûts liés aux expatriés étrangers",
+      "L'autonomie : un pays souverain doit former lui-même ses propres compétences",
+      "La stratégie de création d'emplois pour les jeunes diplômés",
+      "La conformité aux objectifs de développement durable de l'ONU"
+    ],
+    "bonneReponse": 1,
+    "explication": "Former localement ses compétences exprime la valeur d'autonomie : un pays qui dépend entièrement de l'expertise étrangère pour ses services essentiels n'est pas vraiment souverain.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_018",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur la RPP incarne-t-elle dans sa relation avec les populations déplacées internes ?",
+    "options": [
+      "La sécurité nationale prime sur les droits individuels des déplacés",
+      "La solidarité : l'État doit protéger et soutenir ceux que la guerre a chassés de leurs terres",
+      "La gestion humanitaire déléguée aux organisations internationales",
+      "La réinstallation rapide pour libérer les zones stratégiques"
+    ],
+    "bonneReponse": 1,
+    "explication": "S'occuper des déplacés internes exprime la valeur de solidarité nationale : l'État révolutionnaire a le devoir de protéger tous ses citoyens, surtout les plus vulnérables victimes de la guerre.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_019",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur Ibrahim Traoré exprime-t-il en refusant les ingérences étrangères dans la politique intérieure burkinabè ?",
+    "options": [
+      "Le nationalisme agressif hostile à toute relation internationale",
+      "La souveraineté : un peuple seul est juge de sa gouvernance et de ses choix politiques",
+      "La méfiance pathologique envers les partenaires extérieurs",
+      "La stratégie pour cacher les violations des droits humains"
+    ],
+    "bonneReponse": 1,
+    "explication": "Refuser les ingérences étrangères exprime la valeur fondamentale de souveraineté populaire : c'est le peuple burkinabè et lui seul qui a le droit de juger et corriger sa gouvernance.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_020",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur la RPP exprime-t-elle en cherchant à développer une presse nationale forte ?",
+    "options": [
+      "Le contrôle de l'information pour éviter les critiques du régime",
+      "La liberté d'information : un peuple souverain a besoin d'une presse nationale qui lui appartient",
+      "La concurrence avec les médias internationaux pour l'influence régionale",
+      "La stratégie de propagande révolutionnaire pour la mobilisation populaire"
+    ],
+    "bonneReponse": 1,
+    "explication": "Développer une presse nationale exprime la valeur de liberté d'information souveraine : un peuple qui ne peut s'informer que par des médias étrangers n'est pas maître de sa propre narration.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_021",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur commune Sankara et Traoré incarnent-ils tous deux en rejetant l'humiliation diplomatique ?",
+    "options": [
+      "L'arrogance nationaliste refusant tout compromis international",
+      "La dignité : aucun État africain ne doit accepter d'être traité comme un sujet inférieur",
+      "La stratégie de rupture pour renégocier de meilleures conditions",
+      "L'idéologie révolutionnaire hostile aux relations diplomatiques traditionnelles"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara comme Traoré ont refusé les relations humiliantes, incarnant la même valeur de dignité : le Burkina est un État souverain qui mérite d'être traité d'égal à égal, pas comme une colonie à gérer.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_022",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur la RPP exprime-t-elle en cherchant à contrôler davantage les revenus miniers ?",
+    "options": [
+      "Le protectionnisme économique anti-investissement",
+      "La justice distributive : les richesses du sous-sol appartiennent au peuple et doivent lui profiter",
+      "L'idéologie socialiste de nationalisation totale",
+      "La stratégie pour financer exclusivement l'effort de guerre"
+    ],
+    "bonneReponse": 1,
+    "explication": "Reprendre le contrôle des revenus miniers exprime la valeur de justice distributive : les richesses naturelles d'un pays appartiennent à son peuple et les bénéfices doivent lui revenir en priorité.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_023",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur la RPP incarne-t-elle en maintenant un dialogue avec les leaders religieux ?",
+    "options": [
+      "L'instrumentalisation de la religion pour légitimer le pouvoir",
+      "Le respect du pluralisme : dans une société diverse, les leaders religieux sont des acteurs incontournables",
+      "La stratégie pour neutraliser une éventuelle opposition religieuse",
+      "La conformité aux pratiques de gouvernance des pays sahéliens"
+    ],
+    "bonneReponse": 1,
+    "explication": "Dialoguer avec les leaders religieux exprime la valeur de respect du pluralisme : une révolution qui ignore ou combat les institutions religieuses se coupe d'une partie essentielle de la société qu'elle prétend servir.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_024",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur Ibrahim Traoré exprime-t-il en appelant la diaspora burkinabè à soutenir la révolution ?",
+    "options": [
+      "Le nationalisme étroit refusant toute influence extérieure",
+      "La solidarité nationale sans frontières : où qu'il vive, un Burkinabè doit à son pays sa contribution",
+      "La stratégie pour attirer les envois de fonds vers l'économie nationale",
+      "L'obligation légale des citoyens burkinabè à l'étranger"
+    ],
+    "bonneReponse": 1,
+    "explication": "Appeler la diaspora exprime la valeur de solidarité nationale universelle : être burkinabè crée une responsabilité envers son peuple qui ne s'arrête pas aux frontières géographiques.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_025",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur la RPP exprime-t-elle en assurant la continuité des services d'eau et d'électricité malgré la guerre ?",
+    "options": [
+      "La propagande pour montrer que le gouvernement contrôle la situation",
+      "La responsabilité de l'État envers ses citoyens même en temps de crise",
+      "La stratégie pour éviter les troubles sociaux dans les villes",
+      "La conformité aux obligations des contrats avec les entreprises de services"
+    ],
+    "bonneReponse": 1,
+    "explication": "Maintenir les services essentiels en temps de guerre exprime la valeur de responsabilité étatique : l'État doit à ses citoyens les services de base, même quand la situation sécuritaire est difficile.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_026",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur Ibrahim Traoré exprime-t-il en recevant des délégations de victimes civiles de la guerre ?",
+    "options": [
+      "La communication politique pour améliorer son image",
+      "L'empathie et l'écoute : un dirigeant doit connaître et partager la souffrance de son peuple",
+      "L'obligation protocolaire envers les victimes de guerre",
+      "La stratégie pour identifier les zones où l'armée doit intervenir en priorité"
+    ],
+    "bonneReponse": 1,
+    "explication": "Recevoir les victimes civiles exprime la valeur d'empathie : un dirigeant révolutionnaire ne peut gouverner depuis son bureau sans comprendre ce que vivent concrètement ceux qui souffrent de la guerre.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_027",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur la RPP incarne-t-elle en cherchant à développer l'enseignement technique et professionnel ?",
+    "options": [
+      "La formation de main-d'œuvre bon marché pour les entreprises étrangères",
+      "La dignité du travail manuel et technique comme fondement du développement",
+      "La réduction des coûts de l'éducation en évitant les formations universitaires longues",
+      "La stratégie pour réduire le chômage des jeunes dans les villes"
+    ],
+    "bonneReponse": 1,
+    "explication": "Développer l'enseignement technique exprime la valeur de dignité du travail : former des techniciens, artisans et ouvriers qualifiés burkinabè est aussi noble que former des intellectuels, et plus immédiatement utile au développement.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_028",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur la RPP défend-elle en cherchant à réduire la dépendance aux importations alimentaires ?",
+    "options": [
+      "Le protectionnisme agricole pour protéger les producteurs locaux",
+      "L'autonomie : nourrir son peuple par sa propre production est une forme fondamentale de liberté",
+      "La réduction du déficit commercial pour stabiliser la monnaie",
+      "La stratégie pour accumuler des devises étrangères grâce aux exportations agricoles"
+    ],
+    "bonneReponse": 1,
+    "explication": "Réduire les importations alimentaires exprime la valeur d'autonomie alimentaire, héritée de Sankara : un peuple qui dépend des autres pour manger n'est pas vraiment libre et reste vulnérable aux pressions extérieures.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_029",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur Ibrahim Traoré exprime-t-il en rencontrant les familles de soldats tombés au combat ?",
+    "options": [
+      "La stratégie pour maintenir le moral des troupes en campagne",
+      "La gratitude et la solidarité : les familles des martyrs font partie de la nation et méritent reconnaissance",
+      "L'obligation protocolaire envers les soldats de l'armée nationale",
+      "La communication pour montrer que le gouvernement se préoccupe des militaires"
+    ],
+    "bonneReponse": 1,
+    "explication": "Rencontrer les familles des soldats tombés exprime la valeur de gratitude nationale : ceux qui ont perdu un fils ou un père en défendant la patrie méritent que leur sacrifice soit reconnu personnellement par le chef de l'État.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_030",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur la RPP exprime-t-elle en cherchant à développer des capacités de renseignement nationales indépendantes ?",
+    "options": [
+      "La méfiance pathologique envers tous les partenaires étrangers",
+      "L'autonomie stratégique : un État souverain doit avoir ses propres yeux et oreilles pour sa sécurité",
+      "La stratégie pour surveiller les opposants politiques intérieurs",
+      "La conformité aux pratiques des États modernes en matière de sécurité"
+    ],
+    "bonneReponse": 1,
+    "explication": "Développer un renseignement national indépendant exprime la valeur d'autonomie stratégique : un pays qui dépend entièrement des services de renseignement étrangers pour sa propre sécurité n'est pas vraiment souverain.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_031",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur la RPP incarne-t-elle dans sa relation avec les populations des zones reconquises ?",
+    "options": [
+      "La surveillance militaire permanente pour éviter les résurgences jihadistes",
+      "La réconciliation et la reconstruction : les populations qui ont subi la guerre méritent un accompagnement pour reconstruire leur vie",
+      "La punition collective des communautés soupçonnées de sympathies jihadistes",
+      "La délégation de la reconstruction aux ONG internationales spécialisées"
+    ],
+    "bonneReponse": 1,
+    "explication": "Accompagner la reconstruction dans les zones reconquises exprime la valeur de réconciliation nationale : la victoire militaire n'est qu'une étape, il faut ensuite reconstruire la confiance et la vie des communautés traumatisées.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_032",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur commune Sankara et Traoré partagent-ils sur la question de l'enrichissement personnel au pouvoir ?",
+    "options": [
+      "L'ascétisme religieux qui interdit l'enrichissement personnel",
+      "L'intégrité : celui qui dirige pour servir son peuple ne peut pas utiliser le pouvoir pour s'enrichir",
+      "La stratégie politique pour maintenir une image populaire",
+      "La contrainte juridique des lois anti-corruption burkinabè"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara comme Traoré ont affiché une intégrité personnelle en refusant de s'enrichir au pouvoir, partageant la valeur fondamentale que le leadership révolutionnaire est un service, jamais une opportunité d'enrichissement personnel.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_033",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur la RPP exprime-t-elle en soutenant les femmes entrepreneures burkinabè ?",
+    "options": [
+      "La modernisation de l'économie par l'inclusion des femmes dans le marché",
+      "L'autonomie économique des femmes comme condition de leur émancipation réelle",
+      "La conformité aux objectifs de développement durable sur l'égalité de genre",
+      "La stratégie pour diversifier les sources de revenus des ménages burkinabè"
+    ],
+    "bonneReponse": 1,
+    "explication": "Soutenir les femmes entrepreneures exprime la valeur d'autonomie économique féminine, héritée de Sankara : une femme économiquement autonome est une femme véritablement libre et dignement émancipée.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_034",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur la RPP incarne-t-elle en maintenant le dialogue entre communautés ethniques et religieuses différentes ?",
+    "options": [
+      "La stratégie pour éviter que les divisions communautaires affaiblissent l'effort de guerre",
+      "La cohésion nationale : la diversité burkinabè est une richesse à préserver, pas une menace à contrôler",
+      "La conformité aux recommandations des organisations de médiation internationales",
+      "L'obligation constitutionnelle de protéger les droits des minorités"
+    ],
+    "bonneReponse": 1,
+    "explication": "Maintenir le dialogue intercommunautaire exprime la valeur de cohésion nationale : le Burkina Faso est fort de sa diversité ethnique et religieuse, et la révolution doit unir ces communautés plutôt que les opposer.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_035",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur Ibrahim Traoré exprime-t-il en insistant sur la nécessité d'une révolution mentale avant la révolution politique ?",
+    "options": [
+      "L'idéalisme naïf qui sous-estime les contraintes matérielles",
+      "La libération intérieure : un peuple colonisé dans sa tête ne peut pas construire une vraie souveraineté",
+      "La stratégie pour préparer psychologiquement la population aux sacrifices à venir",
+      "La philosophie personnelle de Traoré sans lien avec la politique concrète"
+    ],
+    "bonneReponse": 1,
+    "explication": "Insister sur la révolution mentale exprime la valeur de libération intérieure, chère à Sankara : avant de changer les structures économiques et politiques, il faut libérer les esprits du complexe de colonisé.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_036",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur la RPP exprime-t-elle en maintenant la gratuité de l'école primaire ?",
+    "options": [
+      "La stratégie pour augmenter les indicateurs d'éducation dans les rapports internationaux",
+      "Le droit à l'éducation comme fondement d'une société juste et d'un développement durable",
+      "La conformité aux obligations des traités internationaux sur les droits de l'enfant",
+      "La politique de bas salaires en formant une main-d'œuvre abondante"
+    ],
+    "bonneReponse": 1,
+    "explication": "Maintenir la gratuité scolaire exprime la valeur du droit à l'éducation : aucun enfant burkinabè ne doit être privé d'école parce que ses parents sont pauvres, car l'éducation est la première richesse d'une nation.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_037",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur la RPP incarne-t-elle en cherchant des solutions africaines aux problèmes africains ?",
+    "options": [
+      "Le repli nationaliste refusant toute expertise étrangère",
+      "La confiance en l'intelligence africaine : l'Afrique a les capacités de résoudre ses propres problèmes",
+      "La méfiance idéologique envers tous les modèles de développement non africains",
+      "La stratégie pour réduire les coûts des consultants et experts étrangers"
+    ],
+    "bonneReponse": 1,
+    "explication": "Chercher des solutions africaines exprime la valeur de confiance en soi collective : les Africains ont l'intelligence, la créativité et les ressources pour résoudre leurs problèmes sans attendre que d'autres le fassent pour eux.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_038",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur la RPP partage-t-elle avec d'autres mouvements révolutionnaires africains contemporains comme au Mali et au Niger ?",
+    "options": [
+      "L'idéologie marxiste-léniniste comme cadre commun",
+      "La dignité africaine refusant la condescendance des anciennes puissances coloniales",
+      "L'alliance militaire contre la France comme objectif commun",
+      "Le projet d'unification politique immédiate de l'Afrique de l'Ouest"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RPP partage avec les révolutions malienne et nigérienne la valeur fondamentale de dignité africaine : ces trois peuples refusent d'être traités comme des sujets inférieurs par des puissances qui perpétuent les attitudes coloniales.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_039",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur la RPP exprime-t-elle en cherchant à développer l'accès à internet et aux nouvelles technologies dans les zones rurales ?",
+    "options": [
+      "La modernisation pour attirer les investissements technologiques étrangers",
+      "L'équité numérique : les ruraux méritent les mêmes outils de connaissance et de communication que les citadins",
+      "La stratégie de surveillance des populations rurales via les réseaux numériques",
+      "La conformité aux objectifs de l'Union Internationale des Télécommunications"
+    ],
+    "bonneReponse": 1,
+    "explication": "Développer l'accès numérique rural exprime la valeur d'équité territoriale : à l'ère du numérique, l'inégalité d'accès à internet est une nouvelle forme d'inégalité des chances que la révolution doit combattre.",
+    "citation": null
+  },
+  {
+    "id": "rpp_v_040",
+    "module": "rpp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur ultime la RPP cherche-t-elle à incarner pour le peuple burkinabè ?",
+    "options": [
+      "La puissance militaire comme garantie de la sécurité nationale",
+      "La dignité retrouvée d'un peuple debout, souverain et maître de son destin",
+      "La prospérité économique comme condition de la stabilité politique",
+      "La démocratie formelle comme légitimité internationale du gouvernement"
+    ],
+    "bonneReponse": 1,
+    "explication": "La valeur ultime de la RPP est la dignité retrouvée : un peuple burkinabè fier de lui-même, souverain dans ses choix, maître de ses ressources et respecté par la communauté internationale en tant qu'égal.",
+    "citation": "« Le peuple du Burkina est debout et ne se couchera plus. » — Ibrahim Traoré"
+  }
+]

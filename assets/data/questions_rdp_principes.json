@@ -1,0 +1,642 @@
+[
+  {
+    "id": "rdp_p_001",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel était l'objectif de Sankara en plantant 10 millions d'arbres ?",
+    "options": [
+      "Créer une industrie du bois",
+      "Lutter contre la désertification et les effets de la sécheresse",
+      "Marquer les frontières nationales",
+      "Fournir du bois de chauffe aux villes"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP lança un programme massif de reboisement pour freiner l'avancée du Sahara et restaurer les équilibres écologiques. Sankara fut l'un des premiers dirigeants africains à parler de crise climatique.",
+    "citation": "« Ceux qui ont de la nourriture ont beaucoup de problèmes. Ceux qui n'en ont pas n'ont qu'un seul problème. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_p_002",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Comment la RDP assura-t-elle l'autosuffisance alimentaire du Burkina Faso ?",
+    "options": [
+      "En important massivement des céréales",
+      "Par les réformes agraires et la mobilisation paysanne",
+      "En créant des supermarchés d'État",
+      "Par l'aide alimentaire internationale"
+    ],
+    "bonneReponse": 1,
+    "explication": "Grâce aux réformes agraires et à la mobilisation des paysans, le Burkina Faso passa de pays déficitaire à pays exportateur de céréales entre 1983 et 1986.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_003",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe économique central Sankara prônait-il pour le développement ?",
+    "options": [
+      "L'intégration dans le marché mondial",
+      "L'aide internationale comme moteur du développement",
+      "Produire et consommer burkinabè — l'autosuffisance nationale",
+      "La privatisation des ressources naturelles"
+    ],
+    "bonneReponse": 2,
+    "explication": "Sankara prônait 'produire et consommer burkinabè'. Il portait des vêtements locaux, encourageait la consommation de produits locaux et réduisait la dépendance aux importations.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_004",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quelle infrastructure la RDP construisit-elle grâce au travail volontaire des Burkinabè ?",
+    "options": [
+      "Un réseau d'autoroutes modernes",
+      "La voie ferrée Ouagadougou-Kaya construite sans aide étrangère",
+      "Un aéroport international à Bobo-Dioulasso",
+      "Un barrage hydroélectrique sur le Mouhoun"
+    ],
+    "bonneReponse": 1,
+    "explication": "La ligne de chemin de fer Ouagadougou-Kaya fut construite par des milliers de Burkinabè volontaires, sans ingénieurs étrangers ni financement extérieur, symbolisant l'autosuffisance révolutionnaire.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_005",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel discours de Sankara à l'ONU est considéré comme son intervention internationale la plus marquante ?",
+    "options": [
+      "Discours de 1983 à l'investiture",
+      "Discours d'octobre 1984 à l'Assemblée générale de l'ONU",
+      "Discours de 1986 au sommet du Mouvement des Non-Alignés",
+      "Discours de 1987 à l'OUA avant son assassinat"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le 4 octobre 1984, Sankara prononça un discours de 40 minutes devant l'Assemblée générale de l'ONU qui fit date : il y défendit la Palestine, condamna l'apartheid, parla de dette et de néocolonialisme.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_006",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quelle fut la position de la RDP sur l'apartheid en Afrique du Sud ?",
+    "options": [
+      "Neutralité diplomatique",
+      "Soutien discret au régime de Pretoria",
+      "Condamnation ferme et soutien actif à l'ANC de Nelson Mandela",
+      "Non-intervention dans les affaires intérieures africaines"
+    ],
+    "bonneReponse": 2,
+    "explication": "Sankara condamna publiquement l'apartheid dès son arrivée au pouvoir et soutint activement l'ANC. Il déclara qu'aucun Africain ne pouvait rester silencieux face à l'oppression d'autres Africains.",
+    "citation": "« Un seul homme opprimé quelque part, c'est toute l'humanité opprimée. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_p_007",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel programme d'infrastructure sanitaire la RDP lança-t-elle dans les zones rurales ?",
+    "options": [
+      "Construction de grands hôpitaux régionaux",
+      "Construction de Cases de Santé dans chaque village",
+      "Importation de médecins étrangers",
+      "Création d'une mutuelle de santé nationale"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP construisit des Cases de Santé dans des centaines de villages, permettant un accès aux soins de base pour les populations rurales les plus éloignées.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_008",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Comment Sankara finançait-il les projets de développement sans recourir à l'aide internationale ?",
+    "options": [
+      "Par l'emprunt sur les marchés financiers",
+      "Par la réduction des dépenses de luxe de l'État et la mobilisation citoyenne",
+      "Par la vente des ressources minières",
+      "Par des taxes spéciales sur les importations"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara réduisit drastiquement les dépenses somptuaires de l'État (voitures de luxe, voyages first class, banquets officiels) et mobilisa les citoyens pour contribuer bénévolement aux projets nationaux.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_009",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel taux d'autosuffisance alimentaire le Burkina atteignit-il sous la RDP ?",
+    "options": [
+      "Le Burkina resta déficitaire tout au long de la RDP",
+      "Le Burkina atteignit 100% d'autosuffisance en céréales dès 1984",
+      "La production céréalière augmenta de 75% entre 1983 et 1986, permettant des excédents exportés",
+      "Le Burkina réduisit ses importations de 20% seulement"
+    ],
+    "bonneReponse": 2,
+    "explication": "Selon les données de la FAO, la production céréalière burkinabè augmenta de 75% sous la RDP, passant de pays importateur à pays capable d'exporter des céréales vers ses voisins.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_010",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quelle position Sankara défendit-il concernant la Palestine lors de son discours à l'ONU ?",
+    "options": [
+      "La neutralité absolue sur le conflit israélo-palestinien",
+      "Le soutien à Israël comme démocratie",
+      "Le droit du peuple palestinien à un État indépendant et la condamnation de l'occupation",
+      "La solution de deux États sans position sur l'occupation"
+    ],
+    "bonneReponse": 2,
+    "explication": "Dans son discours de 1984 à l'ONU, Sankara défendit explicitement le droit des Palestiniens à un État indépendant et condamna l'occupation israélienne, dans la continuité de sa vision anti-impérialiste.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_011",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel fut le principe directeur de la politique extérieure de la RDP ?",
+    "options": [
+      "L'alignement sur le bloc soviétique",
+      "La neutralité totale et le non-alignement passif",
+      "La solidarité active avec tous les peuples opprimés, indépendamment des blocs",
+      "Le renforcement des relations avec la France"
+    ],
+    "bonneReponse": 2,
+    "explication": "La RDP se réclamait du Mouvement des Non-Alignés mais de manière active : elle soutenait les luttes de libération en Namibie, en Palestine, en Afrique du Sud, tout en refusant d'être l'instrument d'un bloc contre l'autre.",
+    "citation": "« Notre révolution n'est ni de l'Est ni de l'Ouest, elle est africaine. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_p_012",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel bilan environnemental peut-on dresser de la RDP en matière de lutte contre la désertification ?",
+    "options": [
+      "La désertification continua au même rythme malgré les efforts",
+      "10 millions d'arbres plantés et construction de diguettes anti-érosion dans des centaines de villages",
+      "La RDP se concentra sur l'industrie et négligea l'environnement",
+      "Des barrages furent construits mais les arbres ne furent pas plantés"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP planta 10 millions d'arbres en 4 ans et construisit des milliers de diguettes pour retenir l'eau et les sols. Ces travaux, réalisés en grande partie par des volontaires, sont reconnus comme un modèle.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_013",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guidait la politique sanitaire de Sankara concernant la vaccination ?",
+    "options": [
+      "Vacciner en priorité les enfants des villes",
+      "Vacciner massivement toute la population en mobilisant l'État et les communautés",
+      "Déléguer la vaccination aux ONG et organisations internationales",
+      "Vacciner uniquement contre les maladies les plus mortelles"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP appliquait le principe de santé publique universelle : protéger tous les enfants burkinabè en mobilisant toutes les ressources de l'État et des communautés pour les campagnes de vaccination.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_014",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe Sankara appliquait-il dans la construction des infrastructures rurales ?",
+    "options": [
+      "Construire d'abord dans les villes puis étendre aux campagnes",
+      "Construire simultanément partout en mobilisant les communautés locales",
+      "Attendre les financements étrangers avant de commencer les travaux",
+      "Construire uniquement les infrastructures rentables économiquement"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP construisait partout à la fois en appliquant le principe de mobilisation communautaire : les habitants construisaient eux-mêmes avec leurs mains, guidés par des techniciens de l'État.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_015",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guidait la politique de Sankara sur l'utilisation des langues nationales ?",
+    "options": [
+      "Imposer le français comme seule langue officielle pour l'unité nationale",
+      "Utiliser les langues nationales dans l'alphabétisation et la communication avec les paysans",
+      "Créer une nouvelle langue nationale synthétique",
+      "Adopter l'anglais comme langue de modernisation"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP appliquait le principe que communiquer avec le peuple dans sa propre langue est une condition de la démocratie réelle : on ne peut gouverner efficacement des gens qu'on ne comprend pas.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_016",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guidait la politique d'éducation physique obligatoire dans les écoles sous la RDP ?",
+    "options": [
+      "La préparation militaire des jeunes pour l'armée nationale",
+      "Le développement harmonieux du corps et de l'esprit comme condition de citoyens épanouis",
+      "La conformité aux programmes sportifs scolaires internationaux",
+      "La lutte contre l'obésité et les maladies chroniques"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara rendait l'éducation physique obligatoire en appliquant le principe holistique : former un citoyen révolutionnaire complet, sain dans son corps autant que dans son esprit.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_017",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe la RDP appliquait-elle dans la gestion des fonctionnaires corrompus ?",
+    "options": [
+      "La clémence pour maintenir la paix sociale",
+      "La tolérance zéro : la corruption trahit le peuple et doit être punie sans exception",
+      "La rééducation idéologique avant la sanction pénale",
+      "La mutation vers d'autres postes pour éviter la récidive"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP appliquait le principe de tolérance zéro envers la corruption : un fonctionnaire qui vole le peuple trahit la révolution et doit en répondre publiquement, quel que soit son rang.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_018",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guidait la politique de Sankara sur la coopération avec les ONG étrangères ?",
+    "options": [
+      "Refuser toute coopération avec les organisations étrangères",
+      "Accepter la coopération qui respecte les priorités burkinabè sans imposer de conditions politiques",
+      "Déléguer entièrement le développement rural aux ONG internationales",
+      "Choisir les ONG selon l'idéologie de leur pays d'origine"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP coopérait avec les ONG étrangères selon le principe de conditionnalité inverse : bienvenues si elles respectent les priorités burkinabè, refusées si elles imposent leurs propres agendas.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_019",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe la RDP appliquait-elle dans la formation des enseignants ?",
+    "options": [
+      "Former les enseignants à l'étranger pour les exposer aux meilleures pratiques mondiales",
+      "Former des enseignants enracinés dans la réalité burkinabè capables d'enseigner dans les langues locales",
+      "Recruter des enseignants étrangers pour remplacer rapidement les non-qualifiés",
+      "Privatiser la formation des enseignants pour améliorer sa qualité"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP formait des enseignants selon le principe d'enracinement local : un bon enseignant burkinabè doit comprendre la réalité de ses élèves et pouvoir communiquer dans leur langue.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_020",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guidait la politique de Sankara sur les investissements étrangers ?",
+    "options": [
+      "Les accueillir sans conditions pour développer rapidement l'économie",
+      "Les accepter uniquement s'ils respectent la souveraineté économique et profitent au peuple burkinabè",
+      "Les refuser totalement pour protéger l'économie nationale",
+      "Les réserver aux seuls pays socialistes alliés du Burkina"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP acceptait les investissements étrangers selon le principe de souveraineté : bienvenu si l'investisseur respecte les règles burkinabè et que les bénéfices profitent au peuple, refusé sinon.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_021",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guidait la politique de Sankara sur les médias d'État ?",
+    "options": [
+      "La propagande au service du gouvernement révolutionnaire",
+      "L'information au service du peuple : éduquer, éveiller les consciences et rendre compte de la révolution",
+      "Le contrôle total de l'information pour éviter les contre-révolutions",
+      "La liberté totale de la presse sans aucune orientation idéologique"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait des médias d'État au service du peuple : informer honnêtement, éduquer, éveiller les consciences politiques, pas simplement faire la propagande du gouvernement.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_022",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe la RDP appliquait-elle dans sa politique de décentralisation administrative ?",
+    "options": [
+      "Centraliser toutes les décisions à Ouagadougou pour l'efficacité",
+      "Rapprocher le pouvoir des citoyens pour que les décisions soient prises au plus près des réalités locales",
+      "Créer des régions autonomes avec leurs propres gouvernements élus",
+      "Déléguer la gestion locale aux chefs traditionnels sous supervision centrale"
+    ],
+    "bonneReponse": 1,
+    "explication": "La décentralisation via les CDR appliquait le principe de proximité : les décisions qui concernent une communauté doivent être prises par cette communauté ou au plus près d'elle.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_023",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guidait la politique de Sankara sur la coopération militaire régionale ?",
+    "options": [
+      "Créer une armée africaine unifiée sous commandement burkinabè",
+      "Coopérer avec les armées voisines pour la sécurité collective sans tutelle extérieure",
+      "Refuser toute coopération militaire pour préserver la souveraineté absolue",
+      "Rejoindre les alliances militaires des grandes puissances mondiales"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara prônait une coopération militaire régionale africaine selon le principe de solidarité souveraine : les pays africains peuvent s'entraider militairement sans avoir besoin d'une puissance tutélaire extérieure.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_024",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe la RDP appliquait-elle dans la fixation des priorités budgétaires ?",
+    "options": [
+      "L'équilibre budgétaire imposé par le FMI comme priorité absolue",
+      "Les besoins essentiels du peuple (santé, éducation, eau) avant tout autre dépense",
+      "Le développement militaire comme condition de toute autre politique",
+      "L'attraction des investisseurs étrangers comme priorité économique principale"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP appliquait le principe des besoins prioritaires : avant de penser à équilibrer les comptes ou d'attirer des investisseurs, l'État doit garantir les besoins essentiels de chaque citoyen.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_025",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guidait la politique de Sankara sur la gestion de l'aide humanitaire étrangère ?",
+    "options": [
+      "L'accepter sans conditions pour maximiser les ressources disponibles",
+      "L'accepter uniquement pour des projets alignés sur les priorités burkinabè et sans conditionnalités politiques",
+      "La refuser systématiquement pour préserver la souveraineté",
+      "La redistribuer directement aux ONG locales sans intervention de l'État"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara acceptait l'aide humanitaire selon le principe de souveraineté conditionnelle : bienvenue si elle sert vraiment le peuple burkinabè sans imposer de conditions politiques ou idéologiques.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_026",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guidait la politique d'éducation civique de la RDP ?",
+    "options": [
+      "Endoctriner les citoyens à l'idéologie officielle de la révolution",
+      "Former des citoyens capables de penser, de critiquer et de participer activement à la gestion publique",
+      "Préparer les citoyens à obéir aux décisions du gouvernement révolutionnaire",
+      "Enseigner l'histoire de la révolution pour créer un sentiment national fort"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP voulait des citoyens éclairés, appliquant le principe que la démocratie réelle nécessite des citoyens capables de penser par eux-mêmes, de critiquer et de participer activement.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_027",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guidait la politique de Sankara sur la coopération avec les syndicats de travailleurs ?",
+    "options": [
+      "Les dissoudre pour éviter qu'ils s'opposent aux politiques révolutionnaires",
+      "Les intégrer comme partenaires dans la définition et l'application des politiques du travail",
+      "Les contrôler via le parti pour qu'ils soutiennent le gouvernement",
+      "Les ignorer comme représentants d'intérêts corporatistes contraires à l'intérêt général"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara cherchait à coopérer avec les syndicats selon le principe de partenariat social : les travailleurs organisés sont des acteurs légitimes dont les droits et les revendications méritent d'être entendus.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_028",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe la RDP appliquait-elle dans la planification des projets de développement rural ?",
+    "options": [
+      "Planifier depuis Ouagadougou par des experts téchniques sans consulter les populations",
+      "Partir des besoins exprimés par les populations locales pour définir les priorités",
+      "Copier les modèles de développement rural des pays africains voisins",
+      "Déléguer entièrement la planification aux organismes internationaux spécialisés"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP appliquait le principe de planification ascendante : les projets de développement doivent partir des besoins réels exprimés par les communautés locales, pas être imposés par des technocrates de la capitale.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_029",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guidait la politique de Sankara sur la formation des cadres militaires ?",
+    "options": [
+      "Les former exclusivement dans les académies militaires françaises",
+      "Former des officiers enracinés dans la réalité burkinabè et conscients de leur mission au service du peuple",
+      "Recruter des officiers étrangers pour moderniser rapidement l'armée",
+      "Former les officiers selon les doctrines militaires soviétiques"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait former des officiers burkinabè selon le principe d'enracinement : un soldat qui comprend la réalité de son peuple et se sent responsable de sa protection est plus efficace qu'un technicien militaire déraciné.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_030",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe la RDP appliquait-elle dans la politique de prix des denrées de première nécessité ?",
+    "options": [
+      "Le libre marché pour que les prix reflètent l'offre et la demande",
+      "La fixation des prix plafonds pour que les plus pauvres puissent se nourrir",
+      "La subvention exclusive des produits d'exportation pour générer des devises",
+      "La libéralisation totale pour attirer les investissements dans l'agriculture"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP fixait des prix plafonds sur les denrées essentielles, appliquant le principe que la nourriture est un droit : les plus pauvres ne doivent pas mourir de faim parce qu'ils ne peuvent pas payer le prix du marché.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_031",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guidait la vision de Sankara sur la coopération technique internationale ?",
+    "options": [
+      "Refuser tout transfert de technologie étrangère pour développer des technologies proprement africaines",
+      "Accepter les transferts de technologie qui permettent aux Burkinabè de maîtriser eux-mêmes les savoir-faire",
+      "Acheter des technologies clés en main sans se soucier du transfert de compétences",
+      "Copier les technologies disponibles sans payer de licences aux propriétaires"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait des transferts de technologie qui émancipent, appliquant le principe que recevoir une machine sans apprendre à la réparer est une nouvelle forme de dépendance technologique.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_032",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe la RDP appliquait-elle dans la gestion des conflits intercommunautaires ?",
+    "options": [
+      "La répression militaire pour rétablir rapidement l'ordre",
+      "La médiation par les CDR locaux en associant les anciens et les chefs traditionnels",
+      "L'intervention directe du gouvernement central pour imposer une solution",
+      "L'indifférence : ces conflits relevaient des affaires internes des communautés"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP appliquait le principe de médiation participative : résoudre les conflits locaux en impliquant les acteurs de la communauté (anciens, CDR, chefs) est plus durable qu'une solution imposée de l'extérieur.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_033",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guidait la politique de Sankara sur l'enseignement supérieur au Burkina ?",
+    "options": [
+      "Former le maximum de diplômés pour créer une élite intellectuelle nationale",
+      "Former des diplômés en adéquation avec les besoins réels du développement burkinabè",
+      "Envoyer tous les étudiants brillants à l'étranger pour les former aux meilleures universités",
+      "Privatiser l'université pour améliorer sa qualité par la compétition"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait un enseignement supérieur au service du développement, appliquant le principe d'adéquation : former des ingénieurs, médecins et agronomes dont le Burkina a besoin, pas des philosophes sans débouchés.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_034",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guidait la politique de Sankara sur la gestion des ressources forestières ?",
+    "options": [
+      "Exploiter au maximum les forêts pour générer des revenus d'exportation",
+      "Gérer durablement les forêts en associant les communautés locales à leur protection",
+      "Nationaliser toutes les forêts et les placer sous contrôle exclusif de l'État",
+      "Laisser les communautés gérer librement leurs forêts sans intervention de l'État"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP appliquait le principe de gestion durable participative : les forêts appartiennent aux générations futures autant qu'aux présentes, et les communautés locales sont les meilleures gardiennes de leur environnement.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_035",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guidait la politique de Sankara sur la propriété de la terre au Burkina ?",
+    "options": [
+      "La terre appartient à l'État qui peut l'attribuer selon les besoins économiques",
+      "La terre appartient à ceux qui la travaillent et ne peut pas être une marchandise",
+      "La propriété privée absolue de la terre comme fondement de l'économie agricole",
+      "La terre est propriété collective des villages sans droit individuel d'exploitation"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP appliquait le principe que la terre appartient à ceux qui la travaillent : les paysans ne peuvent pas être expropriés de la terre qu'ils cultivent depuis des générations par des propriétaires absents.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_036",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guidait la politique de Sankara sur le développement des villes secondaires comme Bobo-Dioulasso ?",
+    "options": [
+      "Concentrer tous les investissements à Ouagadougou comme capitale économique",
+      "Développer équitablement toutes les régions pour éviter l'exode rural et les inégalités territoriales",
+      "Laisser le marché décider de la répartition géographique des activités économiques",
+      "Développer en priorité les villes frontalières pour le commerce international"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP appliquait le principe de développement territorial équilibré : concentrer les richesses dans la capitale crée des inégalités régionales qui appauvrissent les zones rurales et alimentent l'exode.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_037",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guidait la vision économique globale de Sankara pour le Burkina ?",
+    "options": [
+      "L'insertion dans les chaînes de valeur mondiales pour bénéficier de la mondialisation",
+      "La transformation locale des matières premières avant exportation pour créer de la valeur ajoutée nationale",
+      "L'autarcie économique totale coupée du marché mondial",
+      "La spécialisation dans les produits agricoles d'exportation comme le coton"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait transformer les matières premières localement avant de les exporter, appliquant le principe que vendre du coton brut enrichit les acheteurs étrangers, pas les paysans burkinabè qui le produisent.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_038",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "difficile",
+    "enonce": "Quel principe guidait la politique de Sankara sur la liberté de la presse ?",
+    "options": [
+      "La liberté totale de la presse comme condition de la démocratie",
+      "Une presse libre mais responsable, au service de l'intérêt du peuple et non des intérêts privés",
+      "La censure totale de toute information critique envers la révolution",
+      "La nationalisation de tous les médias pour garantir le contrôle révolutionnaire de l'information"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait une presse libre et responsable, appliquant le principe que la liberté de la presse ne peut pas signifier le droit de désinformer ou de servir les intérêts des puissants contre le peuple.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_039",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "facile",
+    "enonce": "Quel principe guidait la politique de santé maternelle de la RDP ?",
+    "options": [
+      "Développer des maternités modernes uniquement dans les grandes villes",
+      "Garantir l'accès aux soins maternels à toutes les femmes burkinabè où qu'elles vivent",
+      "Déléguer les soins maternels aux sages-femmes traditionnelles dans les villages",
+      "Former des médecins spécialisés en obstétrique pour les hôpitaux nationaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP appliquait le principe d'accès universel aux soins maternels : aucune femme burkinabè ne doit mourir en accouchant faute de soins, qu'elle vive à Ouagadougou ou dans un village reculé du Sahel.",
+    "citation": null
+  },
+  {
+    "id": "rdp_p_040",
+    "module": "rdp",
+    "categorie": "principes",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guidait la vision de Sankara sur la coopération entre pays africains voisins ?",
+    "options": [
+      "La compétition pour attirer les investissements et les aides internationales",
+      "La complémentarité et la solidarité : ce que l'un ne peut pas faire seul, les voisins peuvent le faire ensemble",
+      "La non-ingérence totale dans les affaires des pays voisins",
+      "L'intégration économique sur le modèle de l'Union Européenne"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara prônait la solidarité régionale selon le principe de complémentarité : les pays voisins ont des forces et faiblesses différentes et peuvent s'entraider pour surmonter ensemble leurs difficultés communes.",
+    "citation": null
+  }
+]

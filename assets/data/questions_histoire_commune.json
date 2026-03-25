@@ -1,0 +1,642 @@
+[
+  {
+    "id": "hist_001",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "En quelle année la Haute-Volta accéda-t-elle à l'indépendance ?",
+    "options": [
+      "1958",
+      "1960",
+      "1962",
+      "1965"
+    ],
+    "bonneReponse": 1,
+    "explication": "La Haute-Volta accéda à l'indépendance le 5 août 1960, comme la plupart des colonies françaises d'Afrique subsaharienne.",
+    "citation": null
+  },
+  {
+    "id": "hist_002",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Combien d'années séparent la RDP (1983) de la RPP (2022) ?",
+    "options": [
+      "35 ans",
+      "39 ans",
+      "42 ans",
+      "29 ans"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP débuta le 4 août 1983 et la RPP le 30 septembre 2022, soit 39 ans entre les deux révolutions.",
+    "citation": null
+  },
+  {
+    "id": "hist_003",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel événement populaire chassa Blaise Compaoré du pouvoir en 2014 ?",
+    "options": [
+      "Un coup d'État militaire",
+      "Une élection présidentielle",
+      "L'insurrection populaire des 30 et 31 octobre 2014",
+      "Une médiation internationale"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les 30 et 31 octobre 2014, le peuple burkinabè se souleva massivement contre la tentative de Compaoré de modifier la Constitution pour briguer un nouveau mandat, le forçant à fuir en Côte d'Ivoire.",
+    "citation": null
+  },
+  {
+    "id": "hist_004",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel est le point commun le plus évident entre Thomas Sankara et Ibrahim Traoré ?",
+    "options": [
+      "Ils sont tous les deux originaires de la même région",
+      "Tous les deux sont arrivés au pouvoir jeunes par un mouvement militaire révolutionnaire",
+      "Ils ont tous les deux étudié à l'étranger",
+      "Tous les deux ont gouverné pendant exactement 4 ans"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara (33 ans en 1983) et Traoré (34 ans en 2022) sont tous deux arrivés au pouvoir jeunes via un coup d'État révolutionnaire, portés par des idéaux souverainistes et panafricanistes.",
+    "citation": null
+  },
+  {
+    "id": "hist_005",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Pendant combien d'années Blaise Compaoré gouverna-t-il le Burkina Faso après avoir renversé Sankara ?",
+    "options": [
+      "15 ans",
+      "20 ans",
+      "27 ans",
+      "32 ans"
+    ],
+    "bonneReponse": 2,
+    "explication": "Blaise Compaoré gouverna le Burkina Faso de 1987 à 2014, soit 27 ans, avant d'être chassé par l'insurrection populaire d'octobre 2014.",
+    "citation": null
+  },
+  {
+    "id": "hist_006",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quelle phrase de Sankara prédit symboliquement la permanence de ses idées ?",
+    "options": [
+      "'La révolution n'est pas un dîner de gala'",
+      "'On peut tuer un homme mais on ne peut pas tuer ses idées'",
+      "'Nous sommes les héritiers de toutes les révolutions du monde'",
+      "'Notre patrie ou la mort, nous vaincrons'"
+    ],
+    "bonneReponse": 1,
+    "explication": "Cette phrase, prononcée par Sankara, prit une résonance prophétique après son assassinat : ses idées continuèrent de vivre et inspirèrent la génération de 2022.",
+    "citation": "« On peut tuer un homme mais on ne peut pas tuer ses idées. » — Thomas Sankara"
+  },
+  {
+    "id": "hist_007",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quelle crise sécuritaire précipita la chute du président Roch Marc Christian Kaboré en 2022 ?",
+    "options": [
+      "Une guerre civile entre ethnies",
+      "La montée des attaques terroristes jihadistes qui déstabilisèrent le nord et l'est du pays",
+      "Un conflit frontalier avec le Ghana",
+      "Une crise économique majeure due à la chute du cours de l'or"
+    ],
+    "bonneReponse": 1,
+    "explication": "L'incapacité du gouvernement Kaboré à stopper les attaques jihadistes meurtrières, qui se multiplièrent à partir de 2019, provoqua une frustration populaire et militaire qui mena aux coups d'État de 2022.",
+    "citation": null
+  },
+  {
+    "id": "hist_008",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel est le premier coup d'État de 2022 avant celui d'Ibrahim Traoré ?",
+    "options": [
+      "Celui de Paul-Henri Sandaogo Damiba en janvier 2022",
+      "Celui du Général Zida en novembre 2021",
+      "Celui du Colonel Diendéré en septembre 2021",
+      "Celui du Général Ouédraogo en décembre 2021"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le Lieutenant-Colonel Paul-Henri Sandaogo Damiba renversa Kaboré le 24 janvier 2022. Ibrahim Traoré renversa à son tour Damiba le 30 septembre 2022, soit deux coups d'État en moins d'un an.",
+    "citation": null
+  },
+  {
+    "id": "hist_009",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quelle est la date exacte de l'assassinat de Thomas Sankara ?",
+    "options": [
+      "4 août 1987",
+      "15 octobre 1987",
+      "31 décembre 1987",
+      "1er janvier 1988"
+    ],
+    "bonneReponse": 1,
+    "explication": "Thomas Sankara fut assassiné le 15 octobre 1987 lors d'un conseil extraordinaire du CNR, dans un coup d'État organisé par Blaise Compaoré. Il avait 37 ans.",
+    "citation": null
+  },
+  {
+    "id": "hist_010",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel tribunal burkinabè a condamné Blaise Compaoré pour l'assassinat de Sankara ?",
+    "options": [
+      "La Cour Pénale Internationale de La Haye",
+      "Le Tribunal Militaire de Ouagadougou",
+      "La Cour Constitutionnelle du Burkina",
+      "Le Tribunal de Grande Instance de Bobo-Dioulasso"
+    ],
+    "bonneReponse": 1,
+    "explication": "En avril 2022, le Tribunal Militaire de Ouagadougou condamna Blaise Compaoré à la réclusion criminelle à perpétuité pour l'assassinat de Thomas Sankara. Compaoré, en exil en Côte d'Ivoire, fut jugé par contumace.",
+    "citation": null
+  },
+  {
+    "id": "hist_011",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quelle institution panafricaine Sankara et Traoré ont-ils tous deux critiquée pour sa subordination aux intérêts étrangers ?",
+    "options": [
+      "L'Union Africaine",
+      "La Banque Africaine de Développement",
+      "La CEDEAO et les institutions financières de Bretton Woods (FMI/Banque Mondiale)",
+      "La Commission de l'Union Africaine"
+    ],
+    "bonneReponse": 2,
+    "explication": "Sankara critiqua violemment le FMI et la Banque Mondiale comme instruments néocoloniaux. Traoré et l'AES ont ciblé la CEDEAO de la même manière, l'accusant d'être instrumentalisée par les puissances étrangères.",
+    "citation": null
+  },
+  {
+    "id": "hist_012",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quelle est la signification historique de la jonction entre le 4 août 1983 (RDP) et le 30 septembre 2022 (RPP) ?",
+    "options": [
+      "Un simple hasard historique sans lien idéologique",
+      "La continuité d'une aspiration burkinabè profonde à la souveraineté et à la dignité nationale",
+      "Deux coups d'État militaires sans projet politique cohérent",
+      "La démonstration que le Burkina ne peut être gouverné que par des militaires"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les deux révolutions, séparées de 39 ans, expriment la même aspiration profonde du peuple burkinabè à la souveraineté, à la dignité et au refus de la domination étrangère. La RPP est la 'Partie 2' de la RDP.",
+    "citation": "« L'histoire du Burkina est celle d'un peuple qui refuse de plier. »"
+  },
+  {
+    "id": "hist_013",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel nom portait le Burkina Faso avant la révolution de Sankara en 1983 ?",
+    "options": [
+      "République du Volta",
+      "Haute-Volta",
+      "Territoire de la Boucle du Niger",
+      "République Voltaïque"
+    ],
+    "bonneReponse": 1,
+    "explication": "Avant 1984, le Burkina Faso s'appelait la Haute-Volta, nom hérité de la colonisation française. Sankara le rebaptisa Burkina Faso (Pays des Hommes Intègres) le 4 août 1984.",
+    "citation": null
+  },
+  {
+    "id": "hist_014",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel était le rang de Sankara dans l'armée quand il prit le pouvoir en 1983 ?",
+    "options": [
+      "Général de brigade",
+      "Colonel",
+      "Capitaine",
+      "Lieutenant-Colonel"
+    ],
+    "bonneReponse": 2,
+    "explication": "Thomas Sankara était Capitaine quand il prit le pouvoir le 4 août 1983. Il refusa d'ailleurs les promotions qui lui auraient donné un grade plus élevé, fidèle à son idéal d'humilité.",
+    "citation": null
+  },
+  {
+    "id": "hist_015",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel était le rang d'Ibrahim Traoré dans l'armée quand il prit le pouvoir en 2022 ?",
+    "options": [
+      "Général de brigade",
+      "Lieutenant-Colonel",
+      "Capitaine",
+      "Commandant"
+    ],
+    "bonneReponse": 2,
+    "explication": "Ibrahim Traoré était Capitaine quand il prit le pouvoir le 30 septembre 2022, comme Sankara en 1983. Ce parallèle n'a pas manqué d'être relevé par les observateurs.",
+    "citation": null
+  },
+  {
+    "id": "hist_016",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quelle ville est la capitale du Burkina Faso et siège des deux révolutions ?",
+    "options": [
+      "Bobo-Dioulasso",
+      "Koudougou",
+      "Ouagadougou",
+      "Dédougou"
+    ],
+    "bonneReponse": 2,
+    "explication": "Ouagadougou est la capitale politique et administrative du Burkina Faso, siège de la RDP (1983-1987) comme de la RPP (depuis 2022).",
+    "citation": null
+  },
+  {
+    "id": "hist_017",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel mouvement politique renversa Sankara en 1987 ?",
+    "options": [
+      "Le Front Populaire de Blaise Compaoré",
+      "La Rectification Nationale",
+      "Le Conseil de Salut du Peuple",
+      "Le Mouvement de Libération Nationale"
+    ],
+    "bonneReponse": 0,
+    "explication": "Blaise Compaoré créa le Front Populaire pour justifier le renversement de Sankara le 15 octobre 1987, présentant le coup d'État comme une 'rectification' de la révolution.",
+    "citation": null
+  },
+  {
+    "id": "hist_018",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quelle est la principale ressource minière du Burkina Faso au cœur des enjeux de souveraineté des deux révolutions ?",
+    "options": [
+      "Le pétrole",
+      "Le diamant",
+      "L'or",
+      "L'uranium"
+    ],
+    "bonneReponse": 2,
+    "explication": "L'or est la principale ressource minière du Burkina Faso. Sankara voulait que son exploitation profite au peuple, et la RPP reprend ce même idéal en cherchant à renégocier les contrats miniers avec les multinationales.",
+    "citation": null
+  },
+  {
+    "id": "hist_019",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel festival culturel international, soutenu par Sankara, se tient encore aujourd'hui à Ouagadougou ?",
+    "options": [
+      "Le Festival Panafricain d'Alger",
+      "Le FESPACO (Festival Panafricain du Cinéma et de la Télévision de Ouagadougou)",
+      "Le Festival des Arts Nègres de Dakar",
+      "Le Marché des Arts du Spectacle Africain (MASA)"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le FESPACO, le plus grand festival de cinéma africain au monde, fut soutenu activement par Sankara comme outil de l'identité culturelle africaine. Il se tient encore tous les deux ans à Ouagadougou.",
+    "citation": null
+  },
+  {
+    "id": "hist_020",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quelle organisation Sankara critiquait-il pour son rôle dans l'endettement africain ?",
+    "options": [
+      "L'Organisation de l'Unité Africaine (OUA)",
+      "Le Fonds Monétaire International (FMI) et la Banque Mondiale",
+      "L'Organisation Mondiale du Commerce (OMC)",
+      "La Banque Africaine de Développement (BAD)"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara critiquait vigoureusement le FMI et la Banque Mondiale comme instruments du néocolonialisme, imposant des politiques d'ajustement structurel qui appauvrissaient les peuples africains.",
+    "citation": null
+  },
+  {
+    "id": "hist_021",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "En quelle année la crise sécuritaire jihadiste a-t-elle commencé au Burkina Faso ?",
+    "options": [
+      "2012",
+      "2015",
+      "2018",
+      "2020"
+    ],
+    "bonneReponse": 1,
+    "explication": "La crise sécuritaire jihadiste débuta au Burkina Faso en 2015, avec les premières attaques de groupes armés terroristes dans le nord du pays, avant de s'étendre progressivement à l'ensemble du territoire.",
+    "citation": null
+  },
+  {
+    "id": "hist_022",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel pays africain a connu une révolution similaire en 2020 et 2021, inspirant partiellement la RPP burkinabè ?",
+    "options": [
+      "Le Niger",
+      "La Guinée",
+      "Le Mali",
+      "Le Sénégal"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le Mali a connu deux coups d'État (août 2020 et mai 2021) avec une dynamique anti-française et souverainiste similaire à la RPP burkinabè, formant avec le Burkina et le Niger le noyau de l'AES.",
+    "citation": null
+  },
+  {
+    "id": "hist_023",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel procès historique s'est tenu au Burkina Faso en 2021-2022 concernant l'assassinat de Sankara ?",
+    "options": [
+      "Le procès devant la Cour Pénale Internationale de La Haye",
+      "Le procès devant le Tribunal Militaire de Ouagadougou qui condamna Compaoré",
+      "Le procès devant la Cour Suprême du Burkina Faso",
+      "Le procès arbitral devant l'Union Africaine"
+    ],
+    "bonneReponse": 1,
+    "explication": "En 2021-2022, le Tribunal Militaire de Ouagadougou jugea les assassins de Sankara. Blaise Compaoré, en exil en Côte d'Ivoire, fut condamné par contumace à la réclusion criminelle à perpétuité.",
+    "citation": null
+  },
+  {
+    "id": "hist_024",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quelle organisation régionale le Burkina Faso, le Mali et le Niger ont-ils créée en 2023 comme alternative à la CEDEAO ?",
+    "options": [
+      "L'Union des États Sahéliens (UES)",
+      "L'Alliance des États du Sahel (AES)",
+      "La Confédération Sahélienne (CS)",
+      "Le Front de Résistance Sahélien (FRS)"
+    ],
+    "bonneReponse": 1,
+    "explication": "L'Alliance des États du Sahel (AES) fut créée en juillet 2023 par le Burkina Faso, le Mali et le Niger, trois pays dirigés par des juntes militaires partageant une vision souverainiste et anti-françafrique.",
+    "citation": null
+  },
+  {
+    "id": "hist_025",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quelle est la date de l'indépendance du Burkina Faso (alors Haute-Volta) ?",
+    "options": [
+      "4 août 1960",
+      "5 août 1960",
+      "11 décembre 1958",
+      "1er janvier 1960"
+    ],
+    "bonneReponse": 1,
+    "explication": "La Haute-Volta accéda à l'indépendance le 5 août 1960. Sankara choisit symboliquement le 4 août pour sa révolution en 1983, un jour avant l'anniversaire de l'indépendance.",
+    "citation": null
+  },
+  {
+    "id": "hist_026",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel est le surnom populaire donné à Thomas Sankara en Afrique ?",
+    "options": [
+      "Le Lion du Sahel",
+      "Le Che Guevara africain",
+      "L'Étoile du Sahara",
+      "Le Père des pauvres"
+    ],
+    "bonneReponse": 1,
+    "explication": "Thomas Sankara est souvent surnommé 'le Che Guevara africain' en référence au révolutionnaire cubain, pour son idéalisme révolutionnaire, son charisme et son destin tragique.",
+    "citation": null
+  },
+  {
+    "id": "hist_027",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Dans quelle ville du Burkina Faso Sankara fut-il assassiné le 15 octobre 1987 ?",
+    "options": [
+      "Bobo-Dioulasso",
+      "Ouagadougou",
+      "Koudougou",
+      "Banfora"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara fut assassiné à Ouagadougou, la capitale, lors d'un conseil du CNR (Conseil National de la Révolution) qui se tint au siège du parti.",
+    "citation": null
+  },
+  {
+    "id": "hist_028",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel pays africain Sankara visitait-il souvent et dont il s'inspirait pour la politique de santé communautaire ?",
+    "options": [
+      "L'Algérie",
+      "Cuba via ses médecins envoyés en Afrique",
+      "Le Ghana de Jerry Rawlings",
+      "La Tanzanie de Julius Nyerere"
+    ],
+    "bonneReponse": 2,
+    "explication": "Sankara admirait Jerry Rawlings du Ghana pour sa révolution similaire et sa politique de santé communautaire. Les deux dirigeants se rencontraient régulièrement et échangeaient sur leurs expériences révolutionnaires.",
+    "citation": null
+  },
+  {
+    "id": "hist_029",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel instrument de musique Sankara jouait-il ?",
+    "options": [
+      "Le balafon traditionnel",
+      "La guitare électrique",
+      "La kora mandingue",
+      "Le djembé"
+    ],
+    "bonneReponse": 1,
+    "explication": "Thomas Sankara jouait de la guitare et avait fondé un groupe de musique. Il se produisait parfois lors d'événements publics, incarnant son idéal que la révolution a une dimension artistique et culturelle.",
+    "citation": null
+  },
+  {
+    "id": "hist_030",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel ancien président burkinabè Blaise Compaoré renversa-t-il avant de renverser Sankara ?",
+    "options": [
+      "Maurice Yaméogo",
+      "Jean-Baptiste Ouédraogo",
+      "Sangoulé Lamizana",
+      "Gérard Kango Ouédraogo"
+    ],
+    "bonneReponse": 1,
+    "explication": "Jean-Baptiste Ouédraogo fut renversé par Thomas Sankara en août 1983. Compaoré était alors l'allié de Sankara avant de le trahir et de l'assassiner en octobre 1987.",
+    "citation": null
+  },
+  {
+    "id": "hist_031",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel événement international de 1987 permit à Sankara de prononcer son dernier grand discours politique ?",
+    "options": [
+      "Le sommet de l'ONU à New York",
+      "Le sommet de l'OUA à Addis-Abeba sur la dette africaine",
+      "Le sommet du Mouvement des Non-Alignés à Harare",
+      "Le sommet Afrique-France à Paris"
+    ],
+    "bonneReponse": 1,
+    "explication": "En juillet 1987, lors du sommet de l'OUA à Addis-Abeba, Sankara prononça son célèbre discours sur la dette africaine, appelant à une répudiation collective. Ce fut l'un de ses derniers discours publics majeurs.",
+    "citation": null
+  },
+  {
+    "id": "hist_032",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel conflit frontalier le Burkina Faso mena-t-il sous Sankara contre le Mali en 1985 ?",
+    "options": [
+      "La guerre de la bande d'Agacher",
+      "La guerre du Triangle de Dosso",
+      "Le conflit du fleuve Mouhoun",
+      "La guerre des Six Jours sahélienne"
+    ],
+    "bonneReponse": 0,
+    "explication": "En décembre 1985, le Burkina Faso et le Mali menèrent une brève guerre de cinq jours pour le contrôle de la bande d'Agacher, une zone riche en minerais. Un cessez-le-feu fut négocié et le différend réglé par la Cour Internationale de Justice.",
+    "citation": null
+  },
+  {
+    "id": "hist_033",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quelle était la profession de Blaise Compaoré avant de devenir chef d'État du Burkina ?",
+    "options": [
+      "Médecin militaire",
+      "Officier militaire et compagnon de lutte de Sankara",
+      "Instituteur devenu politique",
+      "Haut fonctionnaire de l'administration coloniale"
+    ],
+    "bonneReponse": 1,
+    "explication": "Blaise Compaoré était officier militaire et l'un des quatre compagnons proches de Sankara qui avaient ensemble organisé la révolution de 1983. Sa trahison fut d'autant plus choquante qu'il était un ami proche.",
+    "citation": null
+  },
+  {
+    "id": "hist_034",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quelle organisation régionale africaine Sankara présida-t-il brièvement en 1985-1986 ?",
+    "options": [
+      "L'Organisation de l'Unité Africaine (OUA)",
+      "La Communauté Économique des États de l'Afrique de l'Ouest (CEDEAO)",
+      "Le Comité Inter-États de Lutte contre la Sécheresse au Sahel (CILSS)",
+      "L'Union Économique et Monétaire Ouest Africaine (UEMOA)"
+    ],
+    "bonneReponse": 2,
+    "explication": "Sankara présida le CILSS (Comité Inter-États de Lutte contre la Sécheresse au Sahel), poste qu'il utilisa pour promouvoir ses idées sur la lutte contre la désertification et l'autosuffisance alimentaire sahélienne.",
+    "citation": null
+  },
+  {
+    "id": "hist_035",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel est le drapeau actuel du Burkina Faso adopté sous la RDP de Sankara ?",
+    "options": [
+      "Rouge et vert horizontal avec une étoile jaune",
+      "Rouge et vert horizontal avec une étoile blanche",
+      "Vert, jaune et rouge vertical avec une étoile",
+      "Noir, rouge et jaune avec un soleil central"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le drapeau adopté par Sankara en 1984 est rouge et vert horizontalement avec une étoile jaune centrale. Ce drapeau révolutionnaire est resté le drapeau officiel du Burkina Faso jusqu'à aujourd'hui.",
+    "citation": null
+  },
+  {
+    "id": "hist_036",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quelle est la signification du mot 'Burkina' dans la langue mooré ?",
+    "options": [
+      "Liberté",
+      "Intégrité",
+      "Courage",
+      "Dignité"
+    ],
+    "bonneReponse": 1,
+    "explication": "'Burkina' signifie 'intègre' ou 'homme intègre' en mooré. Combiné avec 'Faso' (patrie en dioula), le nom Burkina Faso signifie 'Pays des Hommes Intègres', choisi par Sankara pour incarner l'idéal révolutionnaire.",
+    "citation": null
+  },
+  {
+    "id": "hist_037",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Combien de personnes approximativement ont été déplacées internes au Burkina Faso à cause de la crise jihadiste que la RPP a héritée ?",
+    "options": [
+      "Environ 200 000 personnes",
+      "Environ 500 000 personnes",
+      "Plus de 2 millions de personnes",
+      "Environ 1 million de personnes"
+    ],
+    "bonneReponse": 2,
+    "explication": "Au moment de la prise de pouvoir de Traoré en 2022, plus de 2 millions de Burkinabè avaient été déplacés par les violences jihadistes, l'un des plus grands crises de déplacement interne d'Afrique de l'Ouest.",
+    "citation": null
+  },
+  {
+    "id": "hist_038",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "difficile",
+    "enonce": "Quel pourcentage approximatif du territoire burkinabè était sous influence ou contrôle des groupes armés terroristes au moment de la prise de pouvoir de Traoré en 2022 ?",
+    "options": [
+      "Environ 10%",
+      "Environ 20%",
+      "Environ 40%",
+      "Environ 60%"
+    ],
+    "bonneReponse": 2,
+    "explication": "En septembre 2022, on estimait qu'environ 40% du territoire burkinabè était sous l'influence ou le contrôle partiel des groupes armés terroristes, principalement dans le nord, l'est et le Sahel.",
+    "citation": null
+  },
+  {
+    "id": "hist_039",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "moyen",
+    "enonce": "Quel est le nom du mouvement qui porta Traoré au pouvoir en septembre 2022 ?",
+    "options": [
+      "Le Mouvement pour la Sauvegarde et la Restauration (MPSR-2)",
+      "Le Front Patriotique de Libération (FPL)",
+      "Le Conseil National de la Révolution (CNR-2)",
+      "Le Mouvement Révolutionnaire Progressiste (MRP)"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le MPSR-2 (Mouvement Patriotique pour la Sauvegarde et la Restauration, 2e version) est l'organe militaire qui porta Ibrahim Traoré au pouvoir le 30 septembre 2022, renversant Damiba.",
+    "citation": null
+  },
+  {
+    "id": "hist_040",
+    "module": "histoire",
+    "categorie": "ideaux",
+    "difficulte": "facile",
+    "enonce": "Quel dirigeant africain contemporain de Sankara menait une révolution similaire au Ghana voisin ?",
+    "options": [
+      "Kwame Nkrumah",
+      "Jerry Rawlings",
+      "John Kufuor",
+      "Kofi Annan"
+    ],
+    "bonneReponse": 1,
+    "explication": "Jerry Rawlings dirigeait le Ghana avec une révolution populaire similaire à celle de Sankara. Les deux hommes étaient proches et s'inspiraient mutuellement dans leurs politiques.",
+    "citation": null
+  }
+]

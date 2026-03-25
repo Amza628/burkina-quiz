@@ -1,0 +1,642 @@
+[
+  {
+    "id": "rdp_v_001",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Que signifie 'Burkina Faso' en mooré et en dioula ?",
+    "options": [
+      "Pays des hommes intègres",
+      "Terre des ancêtres courageux",
+      "Nation des hommes libres",
+      "Patrie des guerriers justes"
+    ],
+    "bonneReponse": 0,
+    "explication": "Burkina signifie 'intègre' en mooré et Faso signifie 'patrie' en dioula. Ensemble : Pays des hommes intègres.",
+    "citation": "« Notre pays produit assez pour nous nourrir tous. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_v_002",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur Sankara incarnait-il en refusant les privilèges du pouvoir ?",
+    "options": [
+      "La générosité",
+      "L'intégrité",
+      "La prudence",
+      "L'autorité"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara vivait modestement, refusait la climatisation, les voitures de luxe et les privilèges habituels du pouvoir. Il incarnait l'intégrité absolue.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_003",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle fut la position de Sankara sur les droits des femmes ?",
+    "options": [
+      "Il n'en parlait pas publiquement",
+      "Il les considérait comme secondaires",
+      "Il fut le premier leader africain à promouvoir activement l'émancipation des femmes",
+      "Il laissait cette question aux traditions locales"
+    ],
+    "bonneReponse": 2,
+    "explication": "Sankara interdit les mutilations génitales, le mariage forcé, et intégra des femmes dans les postes militaires et politiques. Il déclara : 'La révolution et les femmes, c'est la même chose.'",
+    "citation": "« La révolution et les femmes sont indissociables. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_v_004",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Comment s'appelaient les comités populaires créés par la RDP pour mobiliser la population ?",
+    "options": [
+      "Comités Populaires Révolutionnaires (CPR)",
+      "Comités de Défense de la Révolution (CDR)",
+      "Brigades Citoyennes Burkinabè (BCB)",
+      "Conseils Villageois de Développement (CVD)"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les CDR (Comités de Défense de la Révolution) étaient des structures de base mobilisant citoyens et citoyennes pour les projets communautaires et la défense des idéaux révolutionnaires.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_005",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Pourquoi Sankara refusait-il de payer la dette extérieure africaine ?",
+    "options": [
+      "Par manque de ressources financières",
+      "Parce qu'il la considérait comme une reconquête néocoloniale illégitime",
+      "Pour financer l'armée nationale",
+      "Par opposition aux institutions africaines"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara estimait que la dette avait été contractée par des régimes corrompus au profit des colonisateurs, et que la rembourser revenait à perpétuer la domination étrangère.",
+    "citation": "« La dette est une reconquête savamment organisée. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_v_006",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quel acte symbolique Sankara posa-t-il à l'OUA en 1987 sur la question de la dette ?",
+    "options": [
+      "Il proposa un plan de remboursement collectif",
+      "Il signa un accord de restructuration avec le FMI",
+      "Il appela tous les chefs d'État africains à refuser collectivement de payer la dette",
+      "Il créa une banque africaine alternative"
+    ],
+    "bonneReponse": 2,
+    "explication": "Lors du sommet de l'OUA à Addis-Abeba en juillet 1987, Sankara prononça son célèbre discours appelant à une répudiation collective de la dette africaine, estimant qu'aucun pays seul ne pouvait résister.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_007",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle campagne de santé publique la RDP mena-t-elle en une seule semaine en 1984 ?",
+    "options": [
+      "Vaccination de 500 000 enfants contre la polio",
+      "Vaccination de 2,5 millions d'enfants contre la méningite, la rougeole et la fièvre jaune",
+      "Distribution de moustiquaires à 1 million de familles",
+      "Construction de 100 dispensaires ruraux"
+    ],
+    "bonneReponse": 1,
+    "explication": "En 1984, la RDP organisa une campagne nationale de vaccination qui immunisa 2,5 millions d'enfants en une semaine, un exploit sanitaire salué internationalement.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_008",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quel principe guidait la politique salariale de Sankara vis-à-vis des fonctionnaires ?",
+    "options": [
+      "Augmenter massivement les salaires des hauts fonctionnaires",
+      "Réduire les écarts de salaires et baisser les indemnités des ministres",
+      "Privatiser la fonction publique",
+      "Indexer les salaires sur le cours de l'or"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara réduisit drastiquement son propre salaire et celui des ministres, tout en maintenant les salaires des fonctionnaires de base. Il vendait les Mercedes officielles et achetait des Renault 5.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_009",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Lors de quel discours Sankara déclara-t-il : 'Vous ne pouvez pas faire de révolution avec de la soie' ?",
+    "options": [
+      "Discours d'investiture du 4 août 1983",
+      "Discours devant l'Assemblée générale de l'ONU en 1984",
+      "Discours au sommet de l'OUA en 1987",
+      "Discours à la clôture du festival FESPACO 1985"
+    ],
+    "bonneReponse": 1,
+    "explication": "En octobre 1984, Sankara prononça un discours historique devant l'Assemblée générale des Nations Unies où il défendit la souveraineté africaine et la nécessité d'une révolution authentique.",
+    "citation": "« Vous ne pouvez pas faire de révolution avec de la soie. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_v_010",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle réforme agraire majeure la RDP mit-elle en place pour garantir la justice sociale rurale ?",
+    "options": [
+      "La collectivisation totale des terres agricoles",
+      "La redistribution des terres des chefs traditionnels aux paysans sans terres",
+      "La vente des terres à des investisseurs étrangers",
+      "La création de coopératives obligatoires"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP abolit le féodalisme rural et redistribua les terres des chefs traditionnels aux paysans qui les cultivaient. Cette réforme permit au Burkina de passer de l'importation à l'exportation céréalière.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_011",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quel était le nom du programme d'alphabétisation lancé par la RDP dans les langues nationales ?",
+    "options": [
+      "Plan National de l'Éducation Populaire (PNEP)",
+      "Campagne Nationale de l'Alphabétisation (CNA) dans les langues nationales",
+      "Programme Révolutionnaire pour l'Instruction (PRI)",
+      "Initiative Burkinabè pour l'Alphabétisation (IBA)"
+    ],
+    "bonneReponse": 1,
+    "explication": "La RDP lança une vaste Campagne Nationale d'Alphabétisation en mooré, dioula et fulfuldé, reconnaissant que l'éducation dans la langue maternelle était plus efficace.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_012",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Sankara interdisit quelle pratique traditionnelle au nom de l'égalité homme-femme ?",
+    "options": [
+      "Les cérémonies de mariage traditionnelles",
+      "Les mutilations génitales féminines et le mariage forcé",
+      "Les danses rituelles",
+      "Les marchés hebdomadaires"
+    ],
+    "bonneReponse": 1,
+    "explication": "En 1984, Sankara interdit officiellement les mutilations génitales féminines (excision) et le mariage forcé, faisant du Burkina l'un des premiers pays africains à légiférer sur ces questions.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_013",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur Sankara incarnait-il en vivant dans une maison ordinaire sans villa présidentielle ?",
+    "options": [
+      "L'économie sur le budget de l'État",
+      "L'humilité : le dirigeant révolutionnaire vit comme son peuple",
+      "La méfiance envers les symboles du pouvoir bourgeois",
+      "La stratégie sécuritaire pour éviter les attentats"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara habitait une maison modeste, refusant la villa présidentielle. Cette valeur d'humilité signifiait qu'un dirigeant révolutionnaire ne peut pas s'élever au-dessus du peuple qu'il prétend servir.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_014",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur la RDP défendait-elle en construisant des dispensaires dans les villages ?",
+    "options": [
+      "L'efficacité économique de la médecine préventive",
+      "La solidarité : l'État doit protéger la santé de tous ses citoyens sans exception",
+      "La conformité aux programmes de l'OMS",
+      "La formation de médecins locaux pour remplacer les expatriés"
+    ],
+    "bonneReponse": 1,
+    "explication": "Construire des dispensaires partout exprimait la valeur de solidarité nationale : l'État révolutionnaire a le devoir de protéger la santé de chaque citoyen, riche ou pauvre, citadin ou paysan.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_015",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur Sankara exprimait-il en interdisant les mutilations génitales féminines ?",
+    "options": [
+      "La conformité aux conventions internationales des droits humains",
+      "Le respect de l'intégrité physique et de la dignité de chaque femme",
+      "La modernisation des pratiques sociales selon le modèle occidental",
+      "La réduction de la mortalité maternelle pour des raisons démographiques"
+    ],
+    "bonneReponse": 1,
+    "explication": "Interdire l'excision exprimait la valeur de dignité humaine : aucune tradition, même ancienne, ne peut justifier de mutiler le corps d'un être humain contre sa volonté.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_016",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur Sankara incarnait-il en refusant les voyages en classe affaires pour les officiels burkinabè ?",
+    "options": [
+      "L'économie sur le budget des déplacements officiels",
+      "L'égalité : les serviteurs de l'État ne méritent pas plus de confort que les citoyens ordinaires",
+      "La méfiance envers les compagnies aériennes étrangères",
+      "La stratégie de sécurité pour les déplacements officiels"
+    ],
+    "bonneReponse": 1,
+    "explication": "Imposer la classe économique aux officiels incarnait la valeur d'égalité : ceux qui servent l'État n'ont pas le droit de s'octroyer des privilèges que financent des citoyens qui vivent dans la misère.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_017",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur guidait la politique de Sankara de rendre les soins médicaux gratuits pour les enfants ?",
+    "options": [
+      "La stratégie démographique pour augmenter la population",
+      "La justice : un enfant ne doit pas mourir parce que ses parents sont pauvres",
+      "La conformité aux recommandations de l'UNICEF",
+      "L'investissement dans le capital humain pour le développement futur"
+    ],
+    "bonneReponse": 1,
+    "explication": "La gratuité des soins pour les enfants exprimait la valeur de justice : la pauvreté des parents ne doit pas condamner un enfant innocent à souffrir ou à mourir faute de soins.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_018",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur Sankara défendait-il en exigeant que les ministres rendent publics leurs biens ?",
+    "options": [
+      "La transparence comme condition de la confiance entre gouvernants et gouvernés",
+      "La stratégie pour identifier les ministres corrompus",
+      "La conformité aux pratiques démocratiques occidentales",
+      "La dissuasion psychologique contre les tentations de corruption"
+    ],
+    "bonneReponse": 0,
+    "explication": "Exiger la déclaration publique des biens exprimait la valeur de transparence : dans une révolution populaire, les dirigeants n'ont rien à cacher au peuple qu'ils servent.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_019",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur la RDP incarnait-elle en redistribuant les terres des grands propriétaires aux paysans ?",
+    "options": [
+      "L'efficacité productive de la petite agriculture familiale",
+      "La justice sociale : la terre doit appartenir à ceux qui la travaillent",
+      "L'idéologie communiste de collectivisation agricole",
+      "La stratégie pour s'attacher politiquement les paysans"
+    ],
+    "bonneReponse": 1,
+    "explication": "La réforme agraire exprimait la valeur de justice sociale : il est injuste que des grands propriétaires possèdent des terres qu'ils n'exploitent pas pendant que des paysans sans terre meurent de faim.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_020",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur Sankara exprimait-il en créant des Tribunaux Populaires de la Révolution ?",
+    "options": [
+      "La vengeance révolutionnaire contre les anciens dirigeants",
+      "La responsabilité : tout dirigeant doit rendre des comptes au peuple pour sa gestion",
+      "La répression politique des opposants sous couvert judiciaire",
+      "La conformité aux principes de la justice révolutionnaire marxiste"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les Tribunaux Populaires incarnaient la valeur de responsabilité : nul dirigeant n'est au-dessus du peuple, et chacun doit rendre compte publiquement de ce qu'il a fait du pouvoir confié.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_021",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur Sankara exprimait-il en insistant pour que les paysans participent à la conception des projets agricoles ?",
+    "options": [
+      "L'efficacité technique : les paysans connaissent mieux leurs terres",
+      "Le respect de la dignité et du savoir populaire : le peuple n'est pas un objet de développement mais son sujet",
+      "La stratégie politique pour obtenir l'adhésion aux réformes",
+      "La réduction des coûts de consultation des experts étrangers"
+    ],
+    "bonneReponse": 1,
+    "explication": "Impliquer les paysans dans la conception des projets exprimait la valeur de respect du savoir populaire : le développement ne se fait pas pour le peuple mais avec lui, en respectant sa dignité et son intelligence.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_022",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur Sankara incarnait-il en acceptant publiquement ses propres erreurs de gouvernement ?",
+    "options": [
+      "La faiblesse politique qui affaiblit l'autorité du chef",
+      "L'honnêteté intellectuelle : reconnaître ses erreurs est une force, pas une faiblesse",
+      "La stratégie de communication pour paraître humble",
+      "La conformité aux pratiques démocratiques de reddition de comptes"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara reconnaissait publiquement ses erreurs, incarnant la valeur d'honnêteté intellectuelle : un dirigeant révolutionnaire qui prétend être infaillible trahit son peuple et sa propre intégrité.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_023",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur guidait la politique de Sankara envers les handicapés et les personnes vulnérables ?",
+    "options": [
+      "La pitié charitable envers les plus faibles",
+      "La solidarité active : une société se juge à la façon dont elle traite ses membres les plus vulnérables",
+      "L'obligation internationale de protéger les droits des personnes handicapées",
+      "La stratégie pour obtenir des financements des ONG internationales"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara accordait une attention particulière aux personnes vulnérables, exprimant la valeur de solidarité active : la révolution qui ne protège pas ses membres les plus fragiles trahit sa propre raison d'être.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_024",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur Sankara exprimait-il en dialoguant directement avec les chefs traditionnels plutôt que de les ignorer ?",
+    "options": [
+      "Le respect de la légitimité traditionnelle comme base du pouvoir révolutionnaire",
+      "Le pragmatisme politique : intégrer les leaders traditionnels pour éviter leur opposition",
+      "La valeur du dialogue et du respect mutuel même avec ceux qu'on veut transformer",
+      "La stratégie d'encadrement des structures traditionnelles pour les contrôler"
+    ],
+    "bonneReponse": 2,
+    "explication": "Dialoguer avec les chefs traditionnels exprimait la valeur de respect et de dialogue : même en voulant transformer certaines pratiques, le révolutionnaire doit respecter ceux qu'il veut convaincre.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_025",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur Sankara exprimait-il en traitant les prisonniers politiques avec respect ?",
+    "options": [
+      "La faiblesse politique qui encourage l'opposition",
+      "L'humanité : même ses adversaires méritent d'être traités avec dignité",
+      "La conformité aux conventions internationales des droits humains",
+      "La stratégie pour paraître modéré aux yeux de la communauté internationale"
+    ],
+    "bonneReponse": 1,
+    "explication": "Même envers ses adversaires politiques, Sankara refusait la brutalité gratuite, incarnant la valeur d'humanité : la révolution ne peut pas être cruelle avec ceux qu'elle combat sans se trahir elle-même.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_026",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur guidait la politique de Sankara de nommer des femmes à des postes de responsabilité militaire ?",
+    "options": [
+      "La nécessité militaire face au manque d'officiers masculins qualifiés",
+      "L'égalité réelle entre hommes et femmes dans toutes les sphères, y compris les plus traditionnellement masculines",
+      "La conformité aux pratiques des armées révolutionnaires dans le monde",
+      "La stratégie de communication pour l'image internationale du Burkina"
+    ],
+    "bonneReponse": 1,
+    "explication": "Nommer des femmes officières exprimait la valeur d'égalité réelle : si la révolution libère le peuple, elle doit commencer par abolir concrètement les discriminations de genre dans tous les domaines.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_027",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur Sankara incarnait-il en payant lui-même ses factures d'électricité et d'eau ?",
+    "options": [
+      "L'économie sur le budget présidentiel",
+      "L'intégrité absolue : même le président est un citoyen ordinaire soumis aux mêmes obligations que tous",
+      "La méfiance envers les services publics qui pourraient le surveiller",
+      "La démonstration que les services publics burkinabè fonctionnaient correctement"
+    ],
+    "bonneReponse": 1,
+    "explication": "Payer ses propres factures exprimait la valeur d'intégrité citoyenne : le président révolutionnaire n'est pas au-dessus des lois et des obligations ordinaires, il est le premier à les respecter.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_028",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur guidait la politique de Sankara d'encourager les Burkinabè à cultiver leurs propres jardins potagers ?",
+    "options": [
+      "La réduction des importations alimentaires pour des raisons économiques",
+      "L'autonomie et la dignité : ne pas dépendre des autres pour se nourrir est une forme de liberté",
+      "La lutte contre l'obésité par la consommation de légumes frais",
+      "La promotion du tourisme agrotechnique pour attirer les visiteurs"
+    ],
+    "bonneReponse": 1,
+    "explication": "Encourager les jardins potagers exprimait la valeur d'autonomie : une famille qui peut se nourrir par son propre travail est plus libre et plus digne qu'une famille dépendante des marchés et de l'aide.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_029",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur Sankara exprimait-il en dialoguant avec les jeunes dans les universités ?",
+    "options": [
+      "La stratégie de recrutement de militants pour la révolution",
+      "Le respect de la jeunesse comme acteur pensant de la révolution, pas simple exécutant",
+      "La surveillance des idées potentiellement contre-révolutionnaires",
+      "La démagogie pour maintenir le soutien de la base estudiantine"
+    ],
+    "bonneReponse": 1,
+    "explication": "Dialoguer avec les étudiants exprimait la valeur de respect de la jeunesse pensante : Sankara voulait convaincre, pas imposer, reconnaissant dans les jeunes des interlocuteurs capables de débattre et de critiquer.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_030",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur guidait la décision de Sankara de maintenir des relations avec des pays aux idéologies très différentes ?",
+    "options": [
+      "L'opportunisme diplomatique sans conviction idéologique",
+      "Le pragmatisme au service du peuple : coopérer avec quiconque peut aider le Burkina sans compromis sur les principes",
+      "L'alignement discret sur le bloc soviétique tout en maintenant des apparences",
+      "La stratégie pour obtenir des aides de plusieurs sources simultanément"
+    ],
+    "bonneReponse": 1,
+    "explication": "Coopérer avec des pays d'idéologies différentes exprimait la valeur de pragmatisme souverain : l'important n'est pas l'idéologie du partenaire mais ce que la coopération apporte concrètement au peuple burkinabè.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_031",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur Sankara exprimait-il en insistant pour que les révolutionnaires apprennent des échecs passés des révolutions africaines ?",
+    "options": [
+      "Le pessimisme sur les capacités révolutionnaires africaines",
+      "L'humilité intellectuelle : apprendre de ses erreurs et de celles des autres est une condition du succès",
+      "La condescendance envers les révolutions africaines qui avaient échoué",
+      "La stratégie pour identifier les erreurs des adversaires politiques"
+    ],
+    "bonneReponse": 1,
+    "explication": "Insister pour apprendre des échecs africains exprimait la valeur d'humilité intellectuelle : un révolutionnaire qui croit tout savoir est condamné à répéter les mêmes erreurs que ceux qui l'ont précédé.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_032",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur Sankara incarnait-il en acceptant la critique publique de certaines politiques de la RDP ?",
+    "options": [
+      "La faiblesse politique qui affaiblit l'autorité révolutionnaire",
+      "La démocratie réelle : une révolution populaire doit rester à l'écoute du peuple qu'elle prétend servir",
+      "La stratégie pour identifier et neutraliser les opposants",
+      "La conformité aux normes démocratiques pour rassurer les partenaires occidentaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "Accepter la critique publique exprimait la valeur de démocratie réelle : une révolution qui n'écoute plus le peuple et réprime toute critique se transforme en dictature ordinaire et trahit ses propres idéaux.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_033",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur fondamentale Sankara incarnait-il en refusant de fuir le Burkina malgré les menaces ?",
+    "options": [
+      "L'inconscience du danger qui le menaçait réellement",
+      "Le courage et la fidélité absolue à son peuple : un révolutionnaire ne peut abandonner son peuple face au danger",
+      "La confiance excessive dans la loyauté de ses proches",
+      "L'impossibilité pratique de s'exiler sans perdre toute légitimité politique"
+    ],
+    "bonneReponse": 1,
+    "explication": "Rester au Burkina malgré les menaces incarnait la valeur suprême de courage et de fidélité : Sankara savait qu'il risquait sa vie mais refusait d'abandonner son peuple par souci de sa propre sécurité.",
+    "citation": "« Je ne peux pas emporter avec moi ceux qui ont cru en moi. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_v_034",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur guidait la politique de Sankara d'alphabétisation en langues nationales plutôt qu'uniquement en français ?",
+    "options": [
+      "Le rejet du français comme langue de l'ancien colonisateur",
+      "Le respect de la dignité linguistique : chaque personne mérite d'apprendre dans sa propre langue",
+      "La stratégie pour réduire l'influence culturelle française au Burkina",
+      "La conformité aux recommandations de l'UNESCO sur l'éducation"
+    ],
+    "bonneReponse": 1,
+    "explication": "Alphabétiser en langues nationales exprimait la valeur de respect de la dignité linguistique : obliger quelqu'un à apprendre uniquement dans une langue étrangère est une forme de domination culturelle.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_035",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur guidait la politique de Sankara de réduire les cérémonies officielles somptueuses ?",
+    "options": [
+      "L'économie sur le budget des cérémonies d'État",
+      "La sobriété républicaine : l'argent public ne doit pas financer l'ostentation des dirigeants",
+      "Le manque de savoir-faire protocolaire du gouvernement révolutionnaire",
+      "La méfiance envers les traditions diplomatiques héritées de la colonisation"
+    ],
+    "bonneReponse": 1,
+    "explication": "Réduire les fastes officiels exprimait la valeur de sobriété républicaine : les ressources publiques sont la propriété du peuple et ne peuvent pas être gaspillées en cérémonies somptueuses pour flatter l'ego des dirigeants.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_036",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur Sankara exprimait-il en demandant aux Burkinabè de ne pas pleurer sa mort si elle survenait ?",
+    "options": [
+      "Le stoïcisme philosophique face à la mort",
+      "Le sacrifice consenti : mourir pour ses idéaux est un choix libre, pas une tragédie à pleurer",
+      "La méfiance envers les manifestations émotionnelles collectives",
+      "La certitude que la révolution continuerait sans lui"
+    ],
+    "bonneReponse": 1,
+    "explication": "Demander de ne pas pleurer sa mort exprimait la valeur du sacrifice consenti : Sankara avait choisi librement de risquer sa vie pour ses idéaux, et ce choix méritait d'être respecté, pas pleuré comme une injustice.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_037",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur guidait la décision de Sankara de partager ses repas avec des soldats ordinaires ?",
+    "options": [
+      "La stratégie pour s'assurer de la loyauté de l'armée",
+      "La fraternité : le chef révolutionnaire ne mange pas mieux que ceux qu'il commande",
+      "La nécessité pratique liée à ses déplacements fréquents sur le terrain",
+      "La conformité aux traditions militaires burkinabè"
+    ],
+    "bonneReponse": 1,
+    "explication": "Partager les repas des soldats ordinaires exprimait la valeur de fraternité militaire : dans une armée révolutionnaire, le chef ne s'isole pas dans des privilèges séparant les officiers des soldats.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_038",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "difficile",
+    "enonce": "Quelle valeur Sankara portait-il sur l'héritage qu'il voulait laisser au Burkina ?",
+    "options": [
+      "Un Burkina riche grâce aux mines et à l'agriculture modernisée",
+      "Un peuple conscient, debout et capable de se gouverner sans tutelle",
+      "Une armée puissante capable de protéger le pays contre toute agression",
+      "Des institutions solides calquées sur les modèles démocratiques occidentaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "Sankara voulait léguer un peuple éveillé et souverain, portant la valeur que le vrai développement n'est pas matériel mais humain : un peuple conscient de ses droits et capable de se gouverner seul.",
+    "citation": "« L'homme n'est rien par lui-même. » — Thomas Sankara"
+  },
+  {
+    "id": "rdp_v_039",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "facile",
+    "enonce": "Quelle valeur guidait la politique de Sankara de construire des puits dans les villages ?",
+    "options": [
+      "L'hydraulique comme investissement économique rentable",
+      "L'accès à l'eau potable comme droit humain fondamental non négociable",
+      "La réduction des maladies hydriques pour diminuer les coûts de santé",
+      "La conformité aux objectifs de développement internationaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "Construire des puits partout exprimait la valeur que l'eau potable est un droit humain fondamental : aucun enfant burkinabè ne doit mourir de soif ou de maladies liées à l'eau insalubre.",
+    "citation": null
+  },
+  {
+    "id": "rdp_v_040",
+    "module": "rdp",
+    "categorie": "valeurs",
+    "difficulte": "moyen",
+    "enonce": "Quelle valeur Sankara exprimait-il en insistant pour que les décisions importantes soient expliquées au peuple ?",
+    "options": [
+      "La démagogie pour justifier des décisions déjà prises",
+      "Le respect : le peuple mérite de comprendre pourquoi on lui demande des sacrifices",
+      "La stratégie pour obtenir l'adhésion populaire aux politiques difficiles",
+      "La conformité aux exigences de transparence des organisations internationales"
+    ],
+    "bonneReponse": 1,
+    "explication": "Expliquer les décisions exprimait la valeur de respect de l'intelligence populaire : un dirigeant qui gouverne sans expliquer traite le peuple comme un mineur incapable de comprendre et donc de décider.",
+    "citation": null
+  }
+]
